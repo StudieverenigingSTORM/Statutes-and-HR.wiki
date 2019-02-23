@@ -13,10 +13,10 @@ Everything related to tech, plus everything which needs to be fixed, tightened o
 * server maintenance
 
 ## Official meeting schedule
-1 once per year,
+* Once per year,
 
 ## Productive gathering
-* at least once per month on a Saturday
+* At least once per month on a Saturday
 
 ## Bezetting:
 **Treasurer** Niels
