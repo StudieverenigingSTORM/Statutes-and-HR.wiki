@@ -1,19 +1,19 @@
 # CHIP (Commissie Hopeloze Informatie Projecten)
-## Wat doen wij
-Alles wat technisch is, kapot kan of nodig is
+## What we do:
+Everything related to tech, plus everything which needs to be fixed, tightened or loosened.
 
-## Project ideeën:
-* Het opzetten van een wiki
-* "consolekast" een kast van consoles
-* "repair the touch functionality of the touchscreen" (ongoing never-ending story)
-* "lichtkrant/interactive displays"
-* new touchscreen
-* display for the bar
+## Ideas for projects:
+* Setting up a STORM wiki
+* Renovating the console cabinet.
+* Repair the touch functionality of the touchscreen (ongoing never-ending story)
+* Interactive display / news ticker
+* new codebase for the touchscreen
+* display for the bar (piwall)
 * app for which games to play in the StoKa
-* serveronderhoud
+* server maintenance
 
-## Vergaderrooster
-1 maal per jaar,
+## Meeting schedule
+1 once per year,
 
 ## Bijeenkomstrooster
 * minimaal 1x in de maand op de zaterdag
