@@ -12,16 +12,15 @@ Everything related to tech, plus everything which needs to be fixed, tightened o
 * app for which games to play in the StoKa
 * server maintenance
 
-## Meeting schedule
+## Official meeting schedule
 1 once per year,
 
-## Bijeenkomstrooster
-* minimaal 1x in de maand op de zaterdag
-* minimaal 1x per jaar op de 3e kerstdag
+## Productive gathering
+* at least once per month on a Saturday
 
 ## Bezetting:
-**Penningmeester** Niels
+**Treasurer** Niels
 
-_Secretaris_ Fabian
+_Secretary_ Fabian
 
-Voorzitter Michael
+Chairman Michael
