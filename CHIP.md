@@ -16,8 +16,8 @@ Alles wat technisch is, kapot kan of nodig is
 1 maal per jaar,
 
 ## Bijeenkomstrooster
-minimaal 1x in de maand op de zaterdag
-minimaal 1x per jaar op de 3e kerstdag
+* minimaal 1x in de maand op de zaterdag
+* minimaal 1x per jaar op de 3e kerstdag
 
 ## Bezetting:
 **Penningmeester** Niels
