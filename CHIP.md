@@ -11,7 +11,8 @@ Everything related to tech, plus everything which needs to be fixed, tightened o
 * display for the bar (piwall)
 * app for which games to play in the StoKa
 * server maintenance
-
+* Dalek trash bins
+* Table football auto scoring mechanism
 ## Official meeting schedule
 * Once per year,
 
