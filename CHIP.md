@@ -1,4 +1,4 @@
-# CHIP (Commissie Hopeloze Informatie Projecten
+# CHIP (Commissie Hopeloze Informatie Projecten)
 ## Wat doen wij
 Alles wat technisch is, kapot kan of nodig is
 
@@ -21,5 +21,7 @@ minimaal 1x per jaar op de 3e kerstdag
 
 ## Bezetting:
 **Penningmeester** Niels
+
 _Secretaris_ Fabian
+
 Voorzitter Michael
