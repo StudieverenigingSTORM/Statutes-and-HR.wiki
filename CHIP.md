@@ -12,12 +12,15 @@ Everything related to tech, plus everything which needs to be fixed, tightened o
 * app for which games to play in the StoKa
 * server maintenance
 * Dalek trash bins
+* Electron scoreboard for caiacaia
 * Table football auto scoring mechanism
 ## Official meeting schedule
 * Once per year,
 
 ## Productive gathering
 * At least once per month on a Saturday
+* At least once per month on a Thursday
+* In 18/19: [Slack](https://stormvu.slack.com)
 
 ## Bezetting:
 **Treasurer** Niels
