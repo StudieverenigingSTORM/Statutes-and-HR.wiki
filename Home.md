@@ -16,4 +16,4 @@ Welcome to the Wiki wiki!
 * PromoCie
 * SportCie
 * StrotKlep
-* [WebCie](/WebCie)
+* [WebCie](./WebCie)
