@@ -12,7 +12,7 @@ Welcome to the Wiki wiki!
 * FeestCie
 * InterCom
 * IntroduxCie
-* LANCie
+* [LANCie](./LANCie)
 * LustrumCie
 * PromoCie
 * SportCie
