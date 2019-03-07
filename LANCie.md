@@ -1,0 +1,1 @@
+This is the LAN Committee. It commits LANs.
