@@ -1,7 +1,7 @@
 Welcome to the Wiki wiki!
 
 ## Committees
-* AAPPcie
+* [AAPPCie](./AAPPCie)
 * ActiviteitenCie
 * BoekenCie
 * BorrelCie
