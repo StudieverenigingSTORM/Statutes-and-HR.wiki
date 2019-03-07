@@ -1,10 +1,11 @@
 Welcome to the Wiki wiki!
 
-##Committees
+## Committees
 * AAPPcie
 * ActiviteitenCie
 * BoekenCie
 * BorrelCie
+* [CHIP](./CHIP)
 * CongressCie
 * ECie
 * EducaCie
