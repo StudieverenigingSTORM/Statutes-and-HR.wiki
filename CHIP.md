@@ -14,6 +14,9 @@ Everything related to tech, plus everything which needs to be fixed, tightened o
 * Dalek trash bins
 * Electron scoreboard for caiacaia
 * Table football auto scoring mechanism
+* Mining rig
+* Auto trader for coins
+
 ## Official meeting schedule
 * Once per year,
 
