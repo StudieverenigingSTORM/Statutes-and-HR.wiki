@@ -16,7 +16,7 @@ Everything related to tech, plus everything which needs to be fixed, tightened o
 * Table football auto scoring mechanism
 * Mining rig
 * Auto trader for coins
-
+* Setup [NGINX](https://github.com/StudieverenigingSTORM/Wiki/wiki/shared/nginx)
 ## Official meeting schedule
 * Once per year,
 
