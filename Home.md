@@ -19,3 +19,5 @@ Welcome to the Wiki wiki!
 * StrotKlep
 * TheeCie
 * [WebCie](./WebCie)
+
+[Board](./notfound)
