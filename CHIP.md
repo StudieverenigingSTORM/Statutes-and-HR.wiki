@@ -21,6 +21,8 @@ Everything related to tech, plus everything which needs to be fixed, tightened o
 * Setup [NGINX](https://github.com/StudieverenigingSTORM/Wiki/wiki/nginx)
 * Updating Tyfoon
 * verification expenses recouping administration / Online declaration tool
+* Setting up our router 1/2
+* Setting up our router 2/2
 
 ## Official meeting schedule
 
