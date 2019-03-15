@@ -17,7 +17,8 @@ Een aantal activiteiten die de AC standaard organiseert elk jaar:
 - Kerstdiner (vlak voor kerst)
 - Open Podium (rond mei)
 - Eindbarbecue (eind van het collegejaar)
-63
+
+
 Als bijzitter van de AC zijn de volgende dingen speciek jouw verantwoordelijkheid:
 Wiki Op de AC wiki zijn veel ideeen te vinden voor activiteiten, en bij elke
 activiteit is veel informatie over hoe dat afgelopen jaren gegaan is. Zorg
