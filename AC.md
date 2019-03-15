@@ -8,7 +8,7 @@ Bij elke activiteit worden 2 leden van de AC aangesteld om die activiteit
 te organiseren. Bij een grote activiteit zoals het kerstdiner is de hele commissie
 actief bij het opzetten.
 Een aantal activiteiten die de AC standaard organiseert elk jaar:
-- Filmavond (elke tentamenweek)
+- Vermaakavond (elke tentamenweek)
 - Pokertoernooi (rond eind september)
 - Console game avond (1x per jaar)
 - Magic toernooi (paar keer per jaar)
