@@ -2,7 +2,7 @@ Welcome to the Wiki wiki!
 
 ## Committees
 * [AAPPCie](./AAPPCie)
-* ActiviteitenCie
+* [ActiviteitenCie] (./AC)
 * BoekenCie
 * BorrelCie
 * [CHIP](./CHIP)
