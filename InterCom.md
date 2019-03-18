@@ -21,9 +21,10 @@ dat geregeld is voor internationale studenten. Ervaring leert dat er namelijk
 een hoop fout gaat in de introductie periode rondom de internationale
 studenten. 
 
+# Internationalisering
 De zaken waarop de Intercom zich op dit moment richt zijn:
 
-__Arrival days__ 
+## Arrival days 
 
 Helaas vallen de "Arrival days"van de internationale studenten
 samen met de IDEEweek. Tijdens de "Arrival days" zijn mensen
@@ -33,14 +34,14 @@ dingen zoals hun bankrekening, hun inschrijving bij de gemeente, hun
 uilenstede kamer en een ets regelen. Dit is dus erg handig, maar valt
 helaas dus samen met de IDEE week.
 
-__Buddies__ 
+## Buddies
 
 Een buddy is een nederlandse student die bekend is met de VU en
 STORM die de internationale studenten wegwijs kan maken. Ook zijn
 de buddies een vraagbaak voor de internationale studenten over zowel
 Amsterdam, als de VU.
 
-__Verdeeldheid__ 
+## Verdeeldheid
 
 Veel van de internationale studenten hebben nauwelijks vriendschappen
 met Nederlandse leerlingen en zijn ook maar weinig betrokken
@@ -49,7 +50,7 @@ voor een semester zoals bij een uitwisseling, maar voor de volledige
 lengte van hun studie. Vriendschappen met Nederlandse mensen zijn
 dus gewenst.
 
-__Onduidelijkheid over de regels__ 
+## Onduidelijkheid over de regels
 
 Veel van de internationale studenten hebben
 moeite met het begrijpen van alle regels van de universiteit. Er
@@ -58,7 +59,7 @@ cijfer invloed had op de hoeveelheid punten die hij voor een vak kreeg.
 Het is belangrijk dat deze regels duidelijk en meerdere keren worden
 uitgelegd.
 
-__IDEEweek__ 
+## IDEEweek
 
 Op dit moment wordt er door de IDEEweek-commissie geen
 rekening gehouden met de internationale studenten. In 2014 was er
@@ -69,6 +70,7 @@ week moesten doen. Er moet dus goed gekeken worden naar hoe de
 IDEEweek moet verlopen voor de internationale studenten. Dit is ook
 afhankelijk van of de "Arrival days"verschoven kunnen worden.
 
+# Integratie binnen STORM
 Naast deze zaken probeert de intercom ook suggesties aan commissies te
 geven voor activiteiten voor de internationale studenten, zeker in het begin
 van het jaar. Zo was de internationale borrel in 2014 een idee van de Intercom.
