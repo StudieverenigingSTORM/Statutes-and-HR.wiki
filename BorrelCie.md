@@ -1,5 +1,11 @@
 _Mogelijk is deze informatie niet meer 100% correct, elke pagina wordt later dit jaar gecontroleerd en vertaald._
 
+**Voorzitter**: Martha Radziszewska
+
+**Secretaris**: Fabian Reinshagen
+
+**Penningmeester**: Erik Bosch
+
 # Intro
 Iedereen bij STORM heeft wel een idee wat de BorrelCie allemaal doet, maar
 dit blijkt toch vaak meer te zijn dan mensen op het eerste oog denken. Hieronder
