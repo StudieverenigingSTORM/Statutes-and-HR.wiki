@@ -1,3 +1,4 @@
+_Mogelijk is deze informatie niet meer 100% correct, elke pagina wordt later dit jaar gecontroleerd en vertaald_
 De Activiteitencommissie, kortweg AC, is de commissie die door het hele
 jaar heen allerlei leuke en gezellige activiteiten organiseert. Elke 2de en 4de
 woensdag van de maand organiseert de AC een activiteit, eigenlijk altijd op
