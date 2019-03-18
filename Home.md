@@ -7,7 +7,7 @@ Welcome to the Wiki wiki!
 * [BorrelCie](./BorrelCie)
 * [CHIP](./CHIP)
 * CongressCie
-* ECie
+* [ECie](./ECie)
 * EducaCie
 * FeestCie
 * InterCom
