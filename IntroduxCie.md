@@ -128,7 +128,8 @@ leuk spel te bedenken. Het is handig als dit spel niet al te moeilijk
 te begrijpen is en het dat behalve het bedenken niet achterlijk veel tijd
 aan voorbereiding kost.
 
-**Bonte avond** 
+**Bonte avond**
+
 Dit is een van je leuke en makkelijke taken, jij moet ervoor
 zorgen dat er thema's bedacht worden voor de bonte avond. Verzin een
 aantal leuke categorien, neem wat actuele zaken en laat mensen lekker
@@ -137,6 +138,7 @@ Hoe meer tijd je hiervoor in de planning inruimt, hoe leuker de stukjes
 worden, dat hangt in ieder geval met elkaar samen.
 
 **Mensen voor op het weekend regelen** 
+
 Als actiepersoon ben jij degenedie alle andere mensen moet regelen die wat gaan doen op het weekend.
 De kookchip heeft ongeveer een man of 6-8 nodig, 5-6 barmannen zijn
 handig, 2 a 3 dj's die afwisselend kunnen draaien zijn nodig. Verder
@@ -182,6 +184,7 @@ vereniging en zorg voor wat leuke speeltjes (lampen, rookmachine) voor
 bij de muziek.
 
 **Vertrek** 
+
 Bij het vertrek naar het weekend op vrijdag is het altijd een hectische
 bende. Vervoer en Locatie heeft ervoor gezorgd dat er een mooi
 busje voor de deur staat, jij moet weten wat erin moet. Het is handig
@@ -191,6 +194,7 @@ het aan te raden dit lijstje van te voren door te spreken tijdens een
 CHIP-vergadering.
 
 **Spel** 
+
 Als je een zeer actieve Actie hebt is dit geen aparte groep maar het kan
 handig zijn hier een apart groepje mensen van te maken. Deze unit is
 verantwoordelijk voor het bedenken van een geniaal spel dat zich over
