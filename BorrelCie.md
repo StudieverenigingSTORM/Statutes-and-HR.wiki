@@ -114,7 +114,7 @@ weten hoe de sitatie ervoor staat om ervoor te zorgen dat er tijdig ingegrepen
 kan worden (door middel van prijsverhogingen oid). Verder moeten er tijdig
 facturen gestuurd worden voor geleverde diensten.
 
-** Voorraadbeheer **
+**Voorraadbeheer**
 
 Voorraadbeheer is van oudsher een van de taken van de penningmeester van
 de BorrelCie. Dit houdt in dat je bijhoudt wat er nog in voorraad is en wat dit
