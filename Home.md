@@ -10,7 +10,7 @@ Welcome to the Wiki wiki!
 * [ECie](./ECie)
 * [EducaCie](./EducaCie)
 * [FeestCie](./FeestCie)
-* InterCom
+* [InterCom](./InterCom)
 * IntroduxCie
 * [LANCie](./LANCie)
 * LustrumCie
