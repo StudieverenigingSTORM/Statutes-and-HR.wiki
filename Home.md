@@ -4,7 +4,7 @@ Welcome to the Wiki wiki!
 * [AAPPCie](./AAPPCie)
 * [ActiviteitenCie](./AC)
 * [BoekenCie](./BoekenCie)
-* BorrelCie
+* [BorrelCie](./BorrelCie)
 * [CHIP](./CHIP)
 * CongressCie
 * ECie
