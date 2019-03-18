@@ -11,7 +11,7 @@ Welcome to the Wiki wiki!
 * [EducaCie](./EducaCie)
 * [FeestCie](./FeestCie)
 * [InterCom](./InterCom)
-* IntroduxCie
+* [IntroduxCie](./IntroduxCie)
 * [LANCie](./LANCie)
 * LustrumCie
 * PromoCie
