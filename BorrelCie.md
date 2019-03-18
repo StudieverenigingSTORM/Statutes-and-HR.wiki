@@ -69,19 +69,19 @@ lid of donateur is van STORM kan zich in dit systeem laten zetten. Wanneer
 er iets gekocht wordt kan deze persoon dat op deze lijst afstrepen. Er zijn
 echter wel regels verbonden aan dit systeem.
 
-- Alleen leden en donateurs van STORM mogen van de lijst gebruik maken.
+_ Alleen leden en donateurs van STORM mogen van de lijst gebruik maken.
 
-- Tijdens baliedienst (werkdagen 12:45- 13:30) kan je jezelf gratis inschrijven.
+- Tijdens baliedienst (werkdagen 12:45- 13:30) kan je jezelf gratis inschrijven.
 
-- Tijdens genoemde baliedienst kan je middels contant of pin geld op je K&T-account zetten.
+- Tijdens genoemde baliedienst kan je middels contant of pin geld op je K&T-account zetten.
 
 - Niet strepen voor wat je eet of drinkt is diefstal.
 
-- Streep altijd het juiste product en niet iets dat er op lijkt maar goedkoper is.
+- Streep altijd het juiste product en niet iets dat er op lijkt maar goedkoper is.
 
-- Een uitgebreide prijslijst hangt bij de bar.
+- Een uitgebreide prijslijst hangt bij de bar.
 
-- Als je niet meer op de K&T-lijst wilt staan, meld je dan af tijdens baliedienst.
+- Als je niet meer op de K&T-lijst wilt staan, meld je dan af tijdens baliedienst.
 
 ## Updaten K&T-lijst
 
