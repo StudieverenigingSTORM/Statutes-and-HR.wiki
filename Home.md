@@ -8,7 +8,7 @@ Welcome to the Wiki wiki!
 * [CHIP](./CHIP)
 * CongressCie
 * [ECie](./ECie)
-* EducaCie
+* [EducaCie](./EducaCie)
 * FeestCie
 * InterCom
 * IntroduxCie
