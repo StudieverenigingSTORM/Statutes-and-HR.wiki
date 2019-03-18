@@ -1,4 +1,5 @@
 _Mogelijk is deze informatie niet meer 100% correct, elke pagina wordt later dit jaar gecontroleerd en vertaald._
+
 **Voorzitter:** Megan van der Brink
 **Secretaris:** Vera de Brouwer
 **Penningmeester:** Mikko Makinen
