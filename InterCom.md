@@ -77,6 +77,8 @@ van het jaar. Zo was de internationale borrel in 2014 een idee van de Intercom.
 Dit zou de integratie van de internationale studenten in STORM kunnen
 verbeteren.
 
+# Integratie binnen de VU
+
 Het is erg belangrijk dat de commissie genoeg contact legt binnen de faculteit
 en de IDEEweek commissie zodat ze mee kunnen denken in naam van de
 internationale studenten. Er moet ook goed op gelet worden dat de persoon
