@@ -1,6 +1,6 @@
 _Mogelijk is deze informatie niet meer 100% correct, elke pagina wordt later dit jaar gecontroleerd en vertaald._
 
-**Intro**
+# Intro
 
 De BoekenCie zorgt ervoor dat alle boeken voor een periode op tijd worden
 besteld en op voorraad zijn tegen de tijd dat het vak wordt gegeven. Ook
@@ -9,7 +9,7 @@ Het spreekt natuurlijk voor zich dat je ook de nancien regelt, maar
 om dat dit voor de BoekenCie nog wel eens een hoop werk wil zijn, is het
 toch wel belangrijk om even te noemen.
 
-**Bestellen**
+# Bestellen
 
 Alle uitgezochte boeken en bijbehorende bestellingen worden sinds periode 3
 van 2013/2014 bijgehouden op de Google Drive van het BoekenCie@gmail.com
@@ -45,7 +45,7 @@ hebben. Dit heeft te maken met de boekenprijzen die nogal schommelen. Op
 deze manier kom je in ieder geval niet voor verassingen te staan. Je kunt
 diezelfde boeken namelijk ook meteen weer bestellen.
 
-**Bijhouden**
+# Bijhouden
 
 Het is belangrijk dat je goed bijhoudt hoeveel boeken je binnen hebt gekregen,
 hoeveel je er verkocht hebt, en hoeveel er dus nog op voorraad zijn. Vergeet
@@ -62,7 +62,7 @@ hebben met alle prijzen voor op de balie samen met de vakken die daarbij
 horen, dus print gewoon het overzicht dat je voor de bestelling hebt gemaakt
 uit.
 
-**Verkopen**
+# Verkopen
 
 - GROTE BOEKVERKOOP: Aan het begin van een nieuw collegejaar is
 het handig een grote boekverkoop te organiseren. Alle eerstejaars (en
@@ -98,7 +98,7 @@ deze persoon nog geen lid zijn, dan moet dit ook afgehandeld worden
 door te mailen naar die persoon met het verzoek tot betaling voor het
 lidmaatschap en eventueel aanvullen van de gegevens.
 
-**Kortingen**
+# Kortingen
 
 Kortingen voor leden bedragen 10 procent op alle boeken. Omdat de boekhandel
 ons 15 procent korting geeft op buitenlandse boeken verdienen wij
@@ -108,11 +108,10 @@ we dan ook niets op. De korting voor niet-leden is het afrondingsverschil,
 omdat vooralsnog de boekenprijzen op euros worden afgerond. In het geval
 van niet-leden is dit altijd naar beneden.
 
-**Financien**
+# Financien
 
-Traditioneel geven de BoekenCiepenningen een hoop gelazer. Het is dan ook
-belangrijk alles goed bij te houden. Facturen en creditnotas van de boekhan-
-del dien je altijd op te bergen in de boekenmap of elektronisch goed te ordenen,
+Traditioneel geven de BoekenCie penningen een hoop gelazer. Het is dan ook
+belangrijk alles goed bij te houden. Facturen en creditnotas van de boekhandel dien je altijd op te bergen in de boekenmap of elektronisch goed te ordenen,
 alsmede alle betalingsbewijzen van kasafstortingen en docentexemplaarformulieren.
 Zorg ook dat je alles wat de boekhandel stuurt grondig nakijkt.
 Het komt namelijk vaak genoeg voor dat facturen, zeker de grotere, niet kloppen.
