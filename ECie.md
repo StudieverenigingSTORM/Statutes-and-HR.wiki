@@ -144,6 +144,7 @@ al zijn afgehandeld. Zodra alles is afgerond noteer je dit ook in dat Excel best
 * Na de voltooing van de voorwaarden maak je een factuur m.b.v. het contract van dat bedrijf. Maak een pdf en zorg dat je alleen pagina 3 t/m pagina 3 als pdf opslaat, het contract zelf is namelijk niet meer van belang voor de factuur. Let op! Check altijd nog even of alles klopt op de factuur.
 
 * Zet het label factuur bij de mail waarin je de factuur stuurt.
+
 * Check tyfoon eens in de zoveel tijd om te weten te komen of er al betaald is of niet zodat je dit kan bijwerken in je overzicht.
 
 # Het onderhouden van contacten
