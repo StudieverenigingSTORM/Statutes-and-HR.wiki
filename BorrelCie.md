@@ -38,7 +38,9 @@ besteld wordt dan wordt er de volgende werkdag geleverd.
 Hier werden vroeger standaard alle boodschappen gedaan, maar sinds het
 contract met Ab InBev eigenlijk alleen nog maar de snacks alsmede de energy
 drink. Dit wordt gewoonlijk 1 keer in de 2 maanden gedaan.
-Albert
+
+## Albert
+
 Een enkele keer bestelt de borrelcie bij Albert, dit gaat dan eigenlijk alleen
 om bier en fris. Dit wordt alleen in uitzonderlijke gevallen gedaan, als er
 op korte termijn op eens geen voorraad blijkt te zijn maar wel een borrel
