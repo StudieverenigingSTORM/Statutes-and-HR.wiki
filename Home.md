@@ -9,7 +9,7 @@ Welcome to the Wiki wiki!
 * CongressCie
 * [ECie](./ECie)
 * [EducaCie](./EducaCie)
-* FeestCie
+* [FeestCie](./FeestCie)
 * InterCom
 * IntroduxCie
 * [LANCie](./LANCie)
