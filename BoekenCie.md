@@ -1,3 +1,5 @@
+_Mogelijk is deze informatie niet meer 100% correct, elke pagina wordt later dit jaar gecontroleerd en vertaald._
+
 **Intro**
 
 De BoekenCie zorgt ervoor dat alle boeken voor een periode op tijd worden
