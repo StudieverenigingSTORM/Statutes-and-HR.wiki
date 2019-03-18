@@ -64,9 +64,9 @@ pas nadat het eerste contact gelegd is. Nuttige documenten hiervoor zijn te
 vinden in de map "ECie/Promotiebestanden".
 
 ## Administratie
-
+
 * Noteer de contactgegevens op de ECie-account in Contactgegevens.xls, tabblad Algemeen.
-
+
 * Label de mailconversatie van het bedrijf waar je mee bezig bent met jouw naam. Stel ook gelijk een filter in bij Gmail dat alle mail van dat bedrijf jouw naam als label krijgt.
 
 # Het overeenkomen van een samenwerking
@@ -84,7 +84,7 @@ ideeen en bereid om daarbij mee te helpen.
 
 ## Administratie
 
-* Voor het noteren van afspraken gebruik je het bestand "template contract+factuur" uit de map "ECie/Templates" en kies je diegene voor jouw oce versie.
+* Voor het noteren van afspraken gebruik je het bestand "template contract+factuur" uit de map "ECie/Templates" en kies je diegene voor jouw oce versie.
 
 Let op! Bij verkeerde programma's kan het zijn dat de uitlijning van het
 STORM logo en de vakken niet goed klopt, check dit met voorgaande
@@ -92,16 +92,16 @@ facturen. Hiervan vul je alles onder Informatie volledig in, vervolgens
 moet nog gecontroleerd worden of alles goed is terecht gekomen in de
 rest van je Excel bestand.
 
-* Vul vervolgens alle producten in die je verkoopt met de prijs erbij
+* Vul vervolgens alle producten in die je verkoopt met de prijs erbij
 
-* Daarna moet je alle bijbehorende contractvoorwaarden erbij zetten.
+* Daarna moet je alle bijbehorende contractvoorwaarden erbij zetten.
 Deze kan je halen uit het bestand "Template Contractvoorwaarden"
 Let op! Niet alle voorwaarden staan hierin gespeciceerd en sommige
 behoeven nog enige aanpassing voordat ze gebruikt kunnen worden.
 
-* Plaats het contract in de goeie map in "Contracten + facturen - per
+* Plaats het contract in de goeie map in "Contracten + facturen - per
 jaar", doe dit aan de hand van de startdatum van het contract.
-
+
 * Stuur het contract op als pdf, doe dit door pagina 1 t/m pagina 1 van
 de Excel sheet op te slaan als pdf. De factuur is namelijk nog niet van
 belang.
@@ -111,13 +111,13 @@ belang.
 
 ## Tips voor het formuleren van de overeenkomsten
 
-* Probeer zo speciek mogelijk te zijn. Indien mogelijk leg tijden vast,
+* Probeer zo speciek mogelijk te zijn. Indien mogelijk leg tijden vast,
 uitgaven waarin advertenties worden geplaatst en dergelijke.
 
-*Probeer ondubbelzinnige zinnen te maken. Niets is zo vervelend als
+*Probeer ondubbelzinnige zinnen te maken. Niets is zo vervelend als
 onenigheid over een contract.
 
-* Probeer zo uitgebreid mogelijk te zijn. Denk niet bij dingen dat ze
+* Probeer zo uitgebreid mogelijk te zijn. Denk niet bij dingen dat ze
 logisch zijn, maar schrijf het gewoon op.
 
 # Het afhandelen van een overeenkomst
@@ -137,15 +137,15 @@ zijn voldaan. Let hierbij ook op dat we het geld inboeken op
 factuurdatum in onze administratie.
 
 ## Administratie
-
+
 * Houdt in het Excel bestand \Overzicht van Sponsoren" bij welke contractpunten
 al zijn afgehandeld. Zodra alles is afgerond noteer je dit ook in dat Excel bestand.
-
+
 * Na de voltooing van de voorwaarden maak je een factuur m.b.v. het contract van dat bedrijf. Maak een pdf en zorg dat je alleen pagina 3 t/m pagina 3 als pdf opslaat, het contract zelf is namelijk niet meer van belang voor de factuur. Let op! Check altijd nog even of alles klopt op de factuur.
 
-* Zet het label factuur bij de mail waarin je de factuur stuurt.
+* Zet het label factuur bij de mail waarin je de factuur stuurt.
 
-* Check tyfoon eens in de zoveel tijd om te weten te komen of er al betaald is of niet zodat je dit kan bijwerken in je overzicht.
+* Check tyfoon eens in de zoveel tijd om te weten te komen of er al betaald is of niet zodat je dit kan bijwerken in je overzicht.
 
 # Het onderhouden van contacten
 Zodra het geld binnen is, betekent dit niet het einde van een contact. Als alles
