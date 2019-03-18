@@ -69,7 +69,7 @@ lid of donateur is van STORM kan zich in dit systeem laten zetten. Wanneer
 er iets gekocht wordt kan deze persoon dat op deze lijst afstrepen. Er zijn
 echter wel regels verbonden aan dit systeem.
 
-_ Alleen leden en donateurs van STORM mogen van de lijst gebruik maken.
+- Alleen leden en donateurs van STORM mogen van de lijst gebruik maken.
 
 - Tijdens baliedienst (werkdagen 12:45- 13:30) kan je jezelf gratis inschrijven.
 
