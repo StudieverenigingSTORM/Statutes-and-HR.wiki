@@ -24,13 +24,8 @@ Een aantal activiteiten die de AC standaard organiseert elk jaar:
 - Open Podium (rond mei)
 - Eindbarbecue (eind van het collegejaar)
 
-Als bijzitter van de AC zijn de volgende dingen speciek jouw verantwoordelijkheid:
-Wiki Op de AC wiki zijn veel ideeen te vinden voor activiteiten, en bij elke
-activiteit is veel informatie over hoe dat afgelopen jaren gegaan is. Zorg
-ervoor dat de organisatoren van elke activiteit de wiki updaten.
-
 # Promotie
-Posters Sinds 2015 worden de posters voor alle commissies gemaakt door
+Sinds 2015 worden de posters voor alle commissies gemaakt door
 de PromoCie. Als bijzitter is het jouw verantwoordelijkheid om ervoor
 te zorgen dat de communicatie tussen de AC en de PromoCie goed
 genoeg is om altijd op tijd posters te hebben. De makkelijkste manier
@@ -38,7 +33,7 @@ om dit te bereiken, is zelf de PromoCie inlichten zodra activiteiten zijn
 vastgesteld.
 
 # Facebook events 
-De facebook events maken voor alle AC activiteiten. Dit
+Het bestuur maakt de facebookevents voor alle AC activiteiten. Dit
 kan de commissie niet zelf doen, omdat zij geen admin zijn van de
 STORM pagina.
 
@@ -47,4 +42,4 @@ STORM pagina.
 Het is het best als de activiteiten van de AC al minstens twee
 maanden van tevoren vaststaan. Zo is er altijd genoeg tijd voor promotie
 en kan iedereen rekening houden met de planning. Zorg er ook
-voor dat de AC inzicht houdt in haar eigen nancien.
+voor dat de AC inzicht houdt in haar eigen financien.
