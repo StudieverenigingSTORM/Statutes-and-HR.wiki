@@ -1,4 +1,4 @@
-__Mogelijk is deze informatie niet meer 100% correct, elke pagina wordt later dit jaar gecontroleerd en vertaald.__
+_Mogelijk is deze informatie niet meer 100% correct, elke pagina wordt later dit jaar gecontroleerd en vertaald._
 
 # Intro
 
