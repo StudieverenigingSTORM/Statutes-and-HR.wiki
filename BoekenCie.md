@@ -32,6 +32,7 @@ afspraak natuurlijk, en plaats je de bestelling. Mailen kan ook, maar ik
 heb ervaren dat het jner is de lijst nog even door te spreken om eventuele
 fouten er nog uit te halen en de schattingen van het aantal boeken per vak
 te bespreken. 
+
 STORM bestelt haar boeken van de 1e en 2e periode in een
 keer vanwege de Grote Boekverkoop aan het begin van het collegejaar. Op
 verzoek van de VU Boekhandel en omdat docenten vaak laat de exacte te
