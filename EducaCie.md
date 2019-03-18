@@ -1,3 +1,5 @@
+_Mogelijk is deze informatie niet meer 100% correct, elke pagina wordt later dit jaar gecontroleerd en vertaald._
+
 # BrainSTORM
 De bedoeling van een BrainSTORM is dat er een docent een kleine lezing
 geeft over zijn of haar vakgebied. Hiermee willen wij de studenten meer
