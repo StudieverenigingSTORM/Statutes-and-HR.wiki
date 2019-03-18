@@ -37,7 +37,7 @@ Op de dag zelf moet je dan nog de StoKa klaar maken voor de brainSTORM:
 
 * Zorg dat de STORMkamer er presentabel uitziet.
 
-*Schuif de banken zodat de docent bij het witte doek kan staan en iedereen hem kan zien.
+* Schuif de banken zodat de docent bij het witte doek kan staan en iedereen hem kan zien.
 
 * Zorg dat het witte doek in de STORMkamer goed hangt.
 
