@@ -51,7 +51,7 @@ moet invullen.
 
 # K&T-lijst
 
-##Regelement K&T-lijst
+## Regelement K&T-lijst
 
 Voor de dagelijkse verkoop van drank en andere versnaperingen wordt gebruik
 gemaakt van het Koe & Thee systeem (K&T-systeem). Iedereen die
@@ -66,7 +66,7 @@ echter wel regels verbonden aan dit systeem.
 - Een uitgebreide prijslijst hangt bij de bar.
 - Als je niet meer op de K&T-lijst wilt staan, meld je dan af tijdens baliedienst.
 
-##Updaten K&T-lijst
+## Updaten K&T-lijst
 
 Vroeger was het een updaten van de lijst een heel gedoe dat door de commissie
 gedaan moest worden, maar sinds de invoering van het digitale systeem is
@@ -114,7 +114,7 @@ weten hoe de sitatie ervoor staat om ervoor te zorgen dat er tijdig ingegrepen
 kan worden (door middel van prijsverhogingen oid). Verder moeten er tijdig
 facturen gestuurd worden voor geleverde diensten.
 
-**Voorraadbeheer **
+** Voorraadbeheer **
 
 Voorraadbeheer is van oudsher een van de taken van de penningmeester van
 de BorrelCie. Dit houdt in dat je bijhoudt wat er nog in voorraad is en wat dit
