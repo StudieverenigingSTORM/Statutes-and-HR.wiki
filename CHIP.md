@@ -23,6 +23,13 @@ Everything related to tech, plus everything which needs to be fixed, tightened o
 * verification expenses recouping administration / Online declaration tool
 * Setting up our router 1/2
 * Setting up our router 2/2
+* De arcadekast
+* De game consolekast
+* STORM app
+* STORM bedrijven back end
+* Touchscreen
+* Het nieuwe windorgel
+* Lichtkrant
 
 ## Official meeting schedule
 
