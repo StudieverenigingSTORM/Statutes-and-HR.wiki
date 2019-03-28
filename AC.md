@@ -1,37 +1,37 @@
-It is possible for this information to not be 100% correct._
+_It is possible for this information to not be 100% correct. If you have questions about this committee, ask somebody you know who is in this committee, or send an email to AC@storm.vu_
 
 **Chair(wo)men:** Megan van der Brink
 
 **Secretary:** Vera de Brouwer
 
-**Tresurer:** Mikko Makinen
+**Treasurer:** Mikko Makinen
 
 # Intro
 
-The Activity Committee, also known as the AC, is the committee who organise fun activities all year round. When there's not a borrel, you can bet that the AC has organized something, to fill your Wednesday evening. The activities differ from just a simple movie night, to an evening where we go and play Paintball. 
+The Activity Committee, also known as the AC, is the committee who organize fun activities all year round. When there's not a borrel, you can bet that the AC has organized something, to fill your Wednesday evening. The activities differ from just a simple movie night, to an evening where we go and play Paintball. 
 
 # Meeting
 The AC organizes a monthly meeting, where we talk about the events that have happened since the last meeting, and organize new activities for the future. 
 
 # Activities
 At every activity, 2 members of the AC are responsible. Except for the bigger activities, like the Christmas dinner and the End Of the Year Barbeque, where everybody helps out. 
-Eventhough there are not really any activities that are set to an specific date, there are some reaccuring activites that the AC organizes every year:
+Even though there are not really any activities that are set to a specific date, there are some reaccuring activities that the AC organizes every year:
 
-- Entertaintment night (every examweek)
+- Entertainment night (every exam week)
 
-This is a night where people are coming together to chill out and get rid of the stress that comes with an exam week. People come and play games together, just hang out, have some snacks, drink some beer, it's just a fun evening where you can relax.
+This is a night where people are coming together to chill out and get rid of the stress that comes with an exam week. People come and play games together, just hang out, have some snacks, drink some beer, it's just a fun evening where you can relax. Organizing an entertainment night is very simple, just make sure that there are enough snacks and that everybody is having a good time, but the latter will go smoothly, don't worry about that. 
 
 - Poker tournament (around the end of September)
 
-Every year, the AC organizes a poker tournament. Here, all members can sign up and win an awesome prize if they are capable of being the last one standing. 
+Every year, the AC organizes a poker tournament. Here, all members can sign up and win an awesome prize if they are capable of being the last one standing. If you organize this, you have to buy some snacks, buy a prize for the winner of the tournament, make sure that there are enough cards and poker chips available. Also, at the event itself, make sure that the night goes smoothly, it helps if you know anything about poker ;)
 
 - Console game night (once per year)
 
+A console game night really speaks for itself, this is a fun night where people can play their favorite games that they've played when they were kids. Again, make sure that there are snacks aplenty at the event itself and make sure everybody is having fun. 
 
+_At time of writing, there is no concrete information available about how to find the consoles required._ 
 
 - Magic toernooi (paar keer per jaar)
-- Spelletjestoernooi (1x per jaar)
-- Weerwolven (1 keer per maand)
 - Kerstdiner (vlak voor kerst)
 - Open Podium (rond mei)
 - Eindbarbecue (eind van het collegejaar)
