@@ -1,28 +1,34 @@
-_Mogelijk is deze informatie niet meer 100% correct, elke pagina wordt later dit jaar gecontroleerd en vertaald._
+It is possible for this information to not be 100% correct._
 
-**Voorzitter:** Megan van der Brink
+**Chair(wo)men:** Megan van der Brink
 
-**Secretaris:** Vera de Brouwer
+**Secretary:** Vera de Brouwer
 
-**Penningmeester:** Mikko Makinen
+**Tresurer:** Mikko Makinen
 
 # Intro
 
-De Activiteitencommissie, kortweg AC, is de commissie die door het hele
-jaar heen allerlei leuke en gezellige activiteiten organiseert. Elke 2de en 4de
-woensdag van de maand organiseert de AC een activiteit, eigenlijk altijd op
-de woensdag, van een simpele lmavond tot karten. De AC vergadert ongeveer
-elke 4 weken en op die vergaderingen worden de afgelopen activiteiten
-gevalueerd en komende activiteiten besproken.
+The Activity Committee, also known as the AC, is the committee who organise fun activities all year round. When there's not a borrel, you can bet that the AC has organized something, to fill your Wednesday evening. The activities differ from just a simple movie night, to an evening where we go and play Paintball. 
 
-# Activiteiten
-Bij elke activiteit worden 2 leden van de AC aangesteld om die activiteit
-te organiseren. Bij een grote activiteit zoals het kerstdiner is de hele commissie
-actief bij het opzetten.
-Een aantal activiteiten die de AC standaard organiseert elk jaar:
-- Vermaakavond (elke tentamenweek)
-- Pokertoernooi (rond eind september)
-- Console game avond (1x per jaar)
+# Meeting
+The AC organizes a monthly meeting, where we talk about the events that have happened since the last meeting, and organize new activities for the future. 
+
+# Activities
+At every activity, 2 members of the AC are responsible. Except for the bigger activities, like the Christmas dinner and the End Of the Year Barbeque, where everybody helps out. 
+Eventhough there are not really any activities that are set to an specific date, there are some reaccuring activites that the AC organizes every year:
+
+- Entertaintment night (every examweek)
+
+This is a night where people are coming together to chill out and get rid of the stress that comes with an exam week. People come and play games together, just hang out, have some snacks, drink some beer, it's just a fun evening where you can relax.
+
+- Poker tournament (around the end of September)
+
+Every year, the AC organizes a poker tournament. Here, all members can sign up and win an awesome prize if they are capable of being the last one standing. 
+
+- Console game night (once per year)
+
+
+
 - Magic toernooi (paar keer per jaar)
 - Spelletjestoernooi (1x per jaar)
 - Weerwolven (1 keer per maand)
