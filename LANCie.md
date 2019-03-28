@@ -10,10 +10,15 @@ Clint Nieuwendijk (treasurer)
 Fabian Reinshagen
 
 Jeroen Heijstek
+
 Shane Minnema
+
 Marta Radziszewska
+
 William Mooijer (board liaison)
+
 Tom Clement
+
 Mikko Makinen
 
 ### History
