@@ -15,7 +15,8 @@ The AC organizes a monthly meeting, where we talk about the events that have hap
 
 # Activities
 At every activity, 2 members of the AC are responsible. Except for the bigger activities, like the Christmas dinner and the End Of the Year Barbeque, where everybody helps out. 
-Even though there are not really any activities that are set to a specific date, there are some reaccuring activities that the AC organizes every year:
+
+Even though there are not really any activities that are set to a specific date, there are some recurring activities that the AC organizes every year:
 
 - Entertainment night (every exam week)
 
@@ -31,8 +32,14 @@ A console game night really speaks for itself, this is a fun night where people 
 
 _At time of writing, there is no concrete information available about how to find the consoles required._ 
 
-- Magic toernooi (paar keer per jaar)
-- Kerstdiner (vlak voor kerst)
+- Magic tournament (a couple of times a year)
+
+Magic, one of the best card games around. A couple of times a year, the AC organizes an evening where STORMers can try to win this game. Like poker, it truly helps if you know anything about the game, but, like poker, this is not a requirement. You need to buy a pack of magic cards for every player that wants to join, and you usually play 2vs2.   
+
+- Christmas dinner (near Christmas)
+
+The Christmas dinner is one of the biggest operations of the AC. Everybody helps around, with the decorations, food, promotion, getting the tables, and more. There is more information about the Chrismas Dinner, and the concrete explanation as to what needs to be done, [here](./ChristmasDinner).
+
 - Open Podium (rond mei)
 - Eindbarbecue (eind van het collegejaar)
 
@@ -55,3 +62,4 @@ Het is het best als de activiteiten van de AC al minstens twee
 maanden van tevoren vaststaan. Zo is er altijd genoeg tijd voor promotie
 en kan iedereen rekening houden met de planning. Zorg er ook
 voor dat de AC inzicht houdt in haar eigen financien.
+
