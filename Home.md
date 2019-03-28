@@ -2,16 +2,16 @@ Welcome to the Wiki wiki!
 
 ## Committees
 * [AAPPCie](./AAPPCie)
-* ActiviteitenCie
-* BoekenCie
-* BorrelCie
+* [ActiviteitenCie](./AC)
+* [BoekenCie](./BoekenCie)
+* [BorrelCie](./BorrelCie)
 * [CHIP](./CHIP)
 * CongressCie
-* ECie
-* EducaCie
-* FeestCie
-* InterCom
-* IntroduxCie
+* [ECie](./ECie)
+* [EducaCie](./EducaCie)
+* [FeestCie](./FeestCie)
+* [InterCom](./InterCom)
+* [IntroduxCie](./IntroduxCie)
 * [LANCie](./LANCie)
 * LustrumCie
 * PromoCie
