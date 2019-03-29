@@ -40,7 +40,12 @@ Magic, one of the best card games around. A couple of times a year, the AC organ
 
 The Christmas dinner is one of the biggest operations of the AC. Everybody helps around, with the decorations, food, promotion, getting the tables, and more. There is more information about the Chrismas Dinner, and the concrete explanation as to what needs to be done, [here](./ChristmasDinner).
 
-- Open Podium (rond mei)
+- Open Mic Night (around May)
+
+_As of writing, the Open Mic Night is being organized by experienced AC members. Information about this event will be updated while it is being organized._ 
+
+The Open Mic Night is another  
+
 - Eindbarbecue (eind van het collegejaar)
 
 # Promotie
