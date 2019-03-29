@@ -3,15 +3,18 @@
 
 Everything related to tech, plus everything which needs to be fixed, tightened or loosened.
 
+## In progress projects:
+
+* [Setting up a STORM wiki](https://github.com/StudieverenigingSTORM/Wiki/wiki)
+* Renovating the console cabinet.
+* app for which games to play in the StoKa
+
 ## Ideas for projects:
 
-* Setting up a STORM wiki
-* Renovating the console cabinet.
 * Repair the touch functionality of the touchscreen (ongoing never-ending story)
 * Interactive display / news ticker
 * new codebase for the touchscreen
 * display for the bar (piwall)
-* app for which games to play in the StoKa
 * server maintenance
 * Dalek trash bins
 * Electron scoreboard for caiacaia
@@ -24,7 +27,6 @@ Everything related to tech, plus everything which needs to be fixed, tightened o
 * Setting up our router 1/2
 * Setting up our router 2/2
 * De arcadekast
-* De game consolekast
 * STORM app
 * STORM bedrijven back end
 * Touchscreen
