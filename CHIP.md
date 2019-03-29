@@ -43,7 +43,7 @@ Everything related to tech, plus everything which needs to be fixed, tightened o
 * At least once per month on a Thursday
 * In 18/19: [Slack](https://stormvu.slack.com)
 
-## Bezetting:
+## Roles:
 
 **Treasurer** Niels
 
