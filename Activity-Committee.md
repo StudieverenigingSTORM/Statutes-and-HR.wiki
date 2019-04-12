@@ -1,6 +1,6 @@
 _It is possible for this information to not be 100% correct. If you have questions about this committee, ask somebody you know who is in this committee, or send an email to AC@storm.vu_
 
-**Chair(wo)men:** Megan van der Brink
+**Chair(wo)man:** Megan van der Brink
 
 **Secretary:** Vera de Brouwer
 
