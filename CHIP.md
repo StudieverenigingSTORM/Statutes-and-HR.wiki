@@ -12,6 +12,11 @@ Everything related to tech, plus everything which needs to be fixed, tightened o
 ## Ideas for projects:
 
 * Repair the touch functionality of the touchscreen (ongoing never-ending story)
+* Programming competitions
+  * Local domjudge server
+  * Additional judgehosts
+  * DOMjudge tweaks
+  * Scoreboards
 * Interactive display / news ticker
 * new codebase for the touchscreen
 * display for the bar (piwall)
