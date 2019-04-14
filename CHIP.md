@@ -7,7 +7,7 @@ Everything related to tech, plus everything which needs to be fixed, tightened o
 
 * [Setting up a STORM wiki](https://github.com/StudieverenigingSTORM/Wiki/wiki)
 * Renovating the console cabinet.
-* app for which games to play in the StoKa
+* [app for which games to play in the StoKa](./boardgameapp)
 
 ## Ideas for projects:
 
