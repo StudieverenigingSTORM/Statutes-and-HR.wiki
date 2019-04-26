@@ -19,6 +19,7 @@ Everything related to tech, plus everything which needs to be fixed, tightened o
   * Scoreboards
 * Interactive display / news ticker
 * new codebase for the touchscreen
+* Get a working password system for all different accounts
 * display for the bar (piwall)
 * server maintenance
 * Dalek trash bins
