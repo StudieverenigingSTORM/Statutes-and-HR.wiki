@@ -1,6 +1,6 @@
 _Mogelijk is deze informatie niet meer 100% correct, elke pagina wordt later dit jaar gecontroleerd en vertaald._
 
-**Voorzitter**: Martha Radziszewska
+**Voorzitter**: Marta Radziszewska
 
 **Secretaris**: Fabian Reinshagen
 
