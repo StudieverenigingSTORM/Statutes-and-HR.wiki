@@ -17,7 +17,7 @@ Welcome to the Wiki wiki!
 * PromoCie
 * SportCie
 * StrotKlep
-* TheeCie
+* [TheeCie](./TheeCie)
 * [WebCie](./WebCie)
 
 [Board](./notfound)
