@@ -38,7 +38,7 @@ Everything related to tech, plus everything which needs to be fixed, tightened o
 * Touchscreen
 * Het nieuwe windorgel
 * Lichtkrant
-* Alexa-like system for windorgol that responds to bestuuuuur. Hoed & Fabi will go and do this
+* Alexa-like system for windorgol. Hoed & Fabi will go and do this
 
 ## Official meeting schedule
 
