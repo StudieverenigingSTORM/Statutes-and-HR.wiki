@@ -11,5 +11,5 @@
 * Max depth of apparatus from screen to cooling installation 274mm
 * Screen size 497mm * 320mm
 
-So 2 possible configurations of screens. 2x2 or 4x1 on with the screens on their sides.
+So 2 possible configurations of screens. 2x2 or 4x1 on with the screens on their sides. In discussion it was decided that it would be 4x1
 
