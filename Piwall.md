@@ -13,4 +13,3 @@
 
 So 2 possible configurations of screens. 2x2 or 4x1 on with the screens on their sides.
 
-We are MAYBE getting a different tap so this project is temporarly on hold till we get conformation of the board.
