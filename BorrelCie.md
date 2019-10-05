@@ -1,96 +1,55 @@
-_Mogelijk is deze informatie niet meer 100% correct, elke pagina wordt later dit jaar gecontroleerd en vertaald._
+This information is in the progress of being translated, please be patient.
 
-**Voorzitter**: Marta Radziszewska
+**Voorzitter**: Fabian Reinshagen
 
-**Secretaris**: Fabian Reinshagen
+**Secretaris**: Bogdan Peter Cercel
 
 **Penningmeester**: Erik Bosch
 
 # Intro
-Iedereen bij STORM heeft wel een idee wat de BorrelCie allemaal doet, maar
-dit blijkt toch vaak meer te zijn dan mensen op het eerste oog denken. Hieronder
-zullen de verschillende taken van de Borrelcie een voor een uitgelegd
-worden. Dit is verdeeld in het bijhouden van de voorraad, de K&T-lijst, een
-borrel draaien en de nancien.
+Everyone at STORM has a pretty clear idea what the BorrelCie does, but this is often incomplete. Underneath the various tasks of the BorrelCie will be explained. These include tasks like inventory maintenance, filling fridges, organising and managing internal and external borrels, and the finances.  
 
-# Voorraad
+# Inventory Management
 
-Het spreekt voor zich dat het zeer belangrijk is ten alle tijden een goede voorraad
-te hebben. Zo moet er genoeg drank, koeken, repen en snacks zijn, ook
-moet er goed op de houdbaarheidsdata gelet worden! Deze spullen worden
-niet allemaal bij dezelfde winkel ingekocht. Hieronder staan de verschillende
-winkels met wat we daar kopen en een aantal opmerkingen over de desbetre
-ende instanties. Ten slotte zal er nog even uitgelegd worden hoe je het
-busje van de VU kan huren voor het inkopen doen.
+Underneath are described the various ways in which we do inventory management.
 
 ## Ab InBev
 
-Sinds medio 2014 heeft STORM een contract met Ab Inbev dat daar al het
-drinken gehaald wordt. Dit gaat dan in eerste plaats over al het bier, maar
-verder ook al het andere drinken met uitzondering van de energy drink omdat
-zij dat niet enigsinds betaalbaar kunnen leveren. Verder is het de afspraak
-dat er niet ergens anders iets gehaald wordt wat door Ab InBev geleverd kan
-worden. Er kan gewoon op de website besteld worden, als er voor 12 uur
-besteld wordt dan wordt er de volgende werkdag geleverd.
+Since 2014 we have a contract with Ab Inbev which can be located on the BorrelCie Google Drive. In essence it say that we should order our beer and soda with them with the exception of energy drink. The orders have to be given trough before Monday 12:00, and then delivery is on the Tuesday. For the deliveries they normally call half an hour before they arrive, at which point the empty kegs and beer crates need to be loaded up onto the gray cart with metal side walls which can currently be found in the WN basement. After these loaded carts are exchanged with Ab Inbev for carts with full kegs, crates of beer, soda, and liquor. Which then need to be put away in their various storage closets.
 
 ## Makro
 
-Hier werden vroeger standaard alle boodschappen gedaan, maar sinds het
-contract met Ab InBev eigenlijk alleen nog maar de snacks alsmede de energy
-drink. Dit wordt gewoonlijk 1 keer in de 2 maanden gedaan.
+We used to do all our shopping here, but these days we just order snacks and energy drinks here. We usually order here once every two months, so if you have a suggestion for a type of snack it might take a while before we have them in stock. The snacks are stored in the "Koekenkast" together with various other bits and bobs.
+ 
+## Albert Heijn
 
-## Albert
-
-Een enkele keer bestelt de borrelcie bij Albert, dit gaat dan eigenlijk alleen
-om bier en fris. Dit wordt alleen in uitzonderlijke gevallen gedaan, als er
-op korte termijn op eens geen voorraad blijkt te zijn maar wel een borrel
-bijvoorbeeld. Als je bij Albert bestelt voor 12:00 kan het er de volgende
-ochtend zijn.
+Very occasionally we order at the Albert Heijn, this is usually only done for emergencies, when the inventory seems to be lacking certain goods but they are required for the borrel the next day. If you order before 12 it can almost always be there the next morning.
 
 ## VU Busje
 
-Wanneer er vroeger inkopen bij de Makro gedaan werden, kon er een busje
-bij de VU gehuurd worden. Ookal bestellen wij alleen nog maar is dit nog
-steeds een optie.Dit moet officieel drie werkdagen van te voren,
-maar wanneer je het aardig vraagt kan dit ook best later. Je kunt het busje
-reserveren bij facilitaire zaken bij de studentenbalie in het hoofdgebouw. Je
-hebt hier het kostenplaatsnummer van STORM nodig. Bij het ophalen van
-het busje heb je je rijbewijs nodig en moet er nog een formuliertje ingevuld
-worden. Afhankelijk van wie je helpt kan het zijn dat je nog de kilometerstand
-moet invullen.
+Incase you require a van to move a lot of objects for BorrelCie activities a van can be rented from the VU. This officially has to be requested 3 working days in advance at the student desk in the main building under the category "facilitaire zaken". Voor this you need to "kostenplaatsnummer" from STORM, you also need to have a driving license with you.
 
-# K&T-lijst
 
-## Regelement K&T-lijst
+# K&T-list
 
-Voor de dagelijkse verkoop van drank en andere versnaperingen wordt gebruik
-gemaakt van het Koe & Thee systeem (K&T-systeem). Iedereen die
-lid of donateur is van STORM kan zich in dit systeem laten zetten. Wanneer
-er iets gekocht wordt kan deze persoon dat op deze lijst afstrepen. Er zijn
-echter wel regels verbonden aan dit systeem.
+## Rules K&T-list
 
-- Alleen leden en donateurs van STORM mogen van de lijst gebruik maken.
+For the daily sales of drinks and snacks we use our K&T system. Everyone who is a member or donor of STORM can let them selfs be put in this list and make use of the system. When they buy something they can put it on their name in the list. There are a couple rules however.
 
-- Tijdens baliedienst (werkdagen 12:45- 13:30) kan je jezelf gratis inschrijven.
+1. Only members and donors of STORM may use this system.
+2. During the desk hour (working days 12:45-13:30) you can sign-up free of charge.
+3. During the desk hour you can put money on your account by cash or pin.
+4. You can always put money on your account trough the [STORM webshop](http://stormwebshop.nl/K-en-T)
+5. Not marking a consumption on your account is theft.
+6. Marking a cheaper consumption is theft.
+7. You can let yourself be removed from the list during desk hours.
 
-- Tijdens genoemde baliedienst kan je middels contant of pin geld op je K&T-account zetten.
 
-- Niet strepen voor wat je eet of drinkt is diefstal.
+# Borrels
 
-- Streep altijd het juiste product en niet iets dat er op lijkt maar goedkoper is.
+## Internal Borrels
 
-- Een uitgebreide prijslijst hangt bij de bar.
-
-- Als je niet meer op de K&T-lijst wilt staan, meld je dan af tijdens baliedienst.
-
-## Updaten K&T-lijst
-
-Vroeger was het een updaten van de lijst een heel gedoe dat door de commissie
-gedaan moest worden, maar sinds de invoering van het digitale systeem is
-dit een stuk makkelijker allemaal en wordt dit automatischdoor het bestuur
-bijgehouden.
-
-# Borrel draaien
+### Starting up
 
 Er zijn twee shifts, een van 16:00 - 19:00 en een van 19:00 - 22:00, ook
 wel bekend als in en uit draaien, die shifts worden door 2 a 3 personen
