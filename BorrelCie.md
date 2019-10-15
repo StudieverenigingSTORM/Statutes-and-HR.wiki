@@ -111,6 +111,17 @@ And after the borrel The fridges should be retrieved and a new count should be m
 
 ### BulBorrel Borrel
 
+The Bulborrels are an event that we as STORM organize for the VU. They are organized for the students that gruadated their bachelor or masters. Since these ex-students are usually bringing their family to the borrel it needs to look a little fancy.
+
+Below is a list of things that need to be present (in the future amounts per people will be added)
+
+* Food: Cake, sausages, Cookies, Chips
+* Sodas
+* Tap with beer
+* Wine: White, Red, Rose, Prosseco
+* Tea, Coffee, Suger, Creamer
+
+Usually the bulborrels are held in the tuinzaal which the VU reserves for us. In the case that they are the tuinzaal needs to be decorated "nicely". To achieve this we grab some standing tables from the StoKa and arrange them in a feng shui manner troughout the tuinzaal. We also grab some "decorations" from P-351 that the VU provides for us. We decorate the tap with the STORM flag, and put on some music from little portable boxes.
 
 # Financien
 
