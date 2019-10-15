@@ -93,13 +93,6 @@ During the regular bar shifts there's usually one person behind the tap tapping 
 14. Make sure all the windows are closed.
 15. Done! Lock the StoKa and thanks for your effort.
 
-Nadat de laatste ronde is geweest worden eventuele lege bierfesjes en glazen
-verzameld en opgeruimd. Verder moet de borrelruimte (gewoonlijk de
-StoKa) geveegd en gedweild worden, en de meubels weer op hun plek gezet
-worden. Verder moet de tap goed schoongemaakt worden, dit houdt in dat
-er heet water door de afvoer gegoten wordt, alsmede langs de taphendel en
-dat er overal met een doek langs gegaan wordt.
-
 ## External Borrels
 
 # Financien
