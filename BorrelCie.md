@@ -123,6 +123,22 @@ Below is a list of things that need to be present (in the future amounts per peo
 
 Usually the bulborrels are held in the tuinzaal which the VU reserves for us. In the case that they are the tuinzaal needs to be decorated "nicely". To achieve this we grab some standing tables from the StoKa and arrange them in a feng shui manner troughout the tuinzaal. We also grab some "decorations" from P-351 that the VU provides for us. We decorate the tap with the STORM flag, and put on some music from little portable boxes.
 
+For the bulborrels we use the same format:
+* Before Bulborrel INSERT_DATE_HERE
+* Soda: Amount of cans
+* Beer: Amount of bottles
+* Wine: Amount of bottles
+* Snacks: Amount and variaty of snacks
+
+If during the borrel something runs out and it is refilled it should be reported in the WhatsApp as follows + Amount of Thing. Example : +24 soda.
+And after the borrel The fridges and tap should be retrieved, the Tuinzaal needs to be swept if there's a lot of things on the floor, and a new count should be made in the following format of what is left.
+
+* After Bulborrel INSERT_DATE_HERE
+* Soda: Amount of cans
+* Beer: Amount of bottles
+* Wine: Amount of bottles
+* Snacks: Amount and variaty of snacks
+
 # Financien
 
 De penningmeester van de BorrelCie is verantwoordelijk voor het in de gaten
