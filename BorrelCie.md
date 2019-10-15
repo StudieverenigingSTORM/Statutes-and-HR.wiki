@@ -95,6 +95,23 @@ During the regular bar shifts there's usually one person behind the tap tapping 
 
 ## External Borrels
 
+### CompSys Borrel
+The CompSys borrel is a borrel that happens every first thursday of the month. They are an unwritten agreement between STORM and the Computer Science departement. They require that two fridges are moved to the Computer Science Coffee room (Room number to be added). Of these two fridges one should be filled with assortiment of sodas and some white wine, and the other one with beer. Other things that need to be brought to the room are empty beer crates, red wine, plastic cups, and a beer opener. Before these borrels a count needs to be made of how much of each thing there is and posted in the WhatsApp in the following format:
+Before CompsysBorrel INSERT_DATE_HERE
+Soda: Amount of cans
+Beer: Amount of bottles
+Wine: Amount of bottles
+
+And after the borrel The fridges should be retrieved and a new count should be made in the following format of what is left.
+After CompsysBorrel INSERT_DATE_HERE
+Soda: Amount of cans
+Beer: Amount of bottles
+Wine: Amount of bottles
+
+
+### BulBorrel Borrel
+
+
 # Financien
 
 De penningmeester van de BorrelCie is verantwoordelijk voor het in de gaten
