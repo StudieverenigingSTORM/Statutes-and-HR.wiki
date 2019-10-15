@@ -4,7 +4,7 @@ This information is in the progress of being translated, please be patient.
 
 **Secretaris**: Bogdan Peter Cercel
 
-**Penningmeester**: Erik Bosch
+**Penningmeester**: Erik Bosch <3
 
 # Intro
 Everyone at STORM has a pretty clear idea what the BorrelCie does, but this is often incomplete. Underneath the various tasks of the BorrelCie will be explained. These include tasks like inventory maintenance, filling fridges, organising and managing internal and external borrels, and the finances.  
@@ -25,7 +25,7 @@ We used to do all our shopping here, but these days we just order snacks and ene
 
 Very occasionally we order at the Albert Heijn, this is usually only done for emergencies, when the inventory seems to be lacking certain goods but they are required for the borrel the next day. If you order before 12 it can almost always be there the next morning.
 
-## VU Busje
+## VU Bus
 
 Incase you require a van to move a lot of objects for BorrelCie activities a van can be rented from the VU. This officially has to be requested 3 working days in advance at the student desk in the main building under the category "facilitaire zaken". Voor this you need to "kostenplaatsnummer" from STORM, you also need to have a driving license with you.
 
@@ -51,28 +51,47 @@ For the daily sales of drinks and snacks we use our K&T system. Everyone who is 
 
 ### Starting up
 
-Er zijn twee shifts, een van 16:00 - 19:00 en een van 19:00 - 22:00, ook
-wel bekend als in en uit draaien, die shifts worden door 2 a 3 personen
-gedraaid. Bij borrels tot laat (12 of 1 uur) kan dit opgeschoven worden met
-een additionele shift er tussen.
+The first shift of every borrel typically starts 30 minutes before the borrel starts, if a borrel has a lot of decorations planned keep in mind that you might need more time or more pairs of hands to complete all the tasks in time.
 
-## Indraaien
+1. There need to be 6 kegs in the bar, and 7 in the keg cooler. These preferably need to be put in the day in advance since it takes a couple hours for a keg to fully cooldown.
+2. The bar needs to be put in the right spot and the handles unlocked (keys in koekenkast).
+2.1. Unlock the liquor cabinet
+2.2. Put the jagermeister and vodka in the freezer.
+3. The external gas bottle needs to be opened, and the little red knobs on the keg attaching mechanism need to be turned in line with the tubing.
+4. Tables, chairs and couches need to be removed from the StoKa, usually you can leave a couple couches, it depends on how busy it will get that borrel.
+4.5 Put up some standing tables.
+5. Fill the sink attached to the serving bar and put 3 droplets (SMALL DROPLETS otherwise it's foam city) into the water.
+6. Wash all the glasses and put them on the bar, beer glasses at the tap, other glasses at the serving bar.
+7. Clean up the dishes a little for some more space.
+8. Grab the IZettle and the tablet from the koekenkast, start both of them and attach them to chargers.
+9. Log into the IZettle app on the tablet
+10. Put on some groovy tracks on the music tablet.
+11. Have a borrel?
 
-Als er een borrel is moet er 's ochtends of de dag er voor fusten koud gezet
-worden. Voor de borrel moet de bar opgeruimd worden en de glazen klaar
-gezet worden en tap klaar en aangezet worden. Verder moet er nog door
-het bestuur een zwevende kas worden opgemaakt alsmede een borrel in de
-touchscreen. Het bedrag wat in de zwevende kas zit staat ook op het verwerkingsformulier, zodat je weet wat er aan het begin in de kas zit. Verder
-moet het pinapparaat klaar gezet worden.
+### Bar Shifts
+During the regular bar shifts there's usually one person behind the tap tapping beers to his hearths content. And atleast one other person at the serving bar, taking orders and making shots/cocktails. People can pay by card or cash, but both need to be registered in the IZettle. If you have special drinks or event related things it is wise to put one extra person at the serving bar dedicated to this task.
 
-## Draaien
+### Closing down
 
-Tijdens het draaien staat er 1 persoon achter de tap om te tappen en de
-andere perso(on/nen) staan bij de touchscreen de betalingen te regelen en
-het drinken aan te geven. Tijdens een borrel kan er ook gepind worden, sinds
-kort ook per transactie in plaats van alleen per tiental.
-
-## Uitdraaien
+1. Call the last round, about 30 minutes before everyone needs to be out of the building, and make all new drinks in plastic cups instead of glass.
+2. Put all the glass on the servingbar, and clean the metal grate they normally stand on (Also clean the inside of the grate).
+3. Collect and wash empty glasses and put them back on the grate.
+4. Collect empty kegs and move them into storage.
+5. Clean out the glass and paper bins.
+6. 15 minutes before building closes make everyone pour their drink in plastic if they where still holding glass.
+7. Start instructing people to get out of the building/ go to a bar in the city/Uilenstede.
+8. Sweep and then mob the StoKa.
+8.1 After mobing is done place back all the furniture.
+9. Sweep and mob the hallway if it's very dirty.
+10. Collect trashbags and trow away.
+11. Clean the tap with boiling water and empty the abyss after cleaning.
+11.1 Close the gas knobs on the keg attachment
+11.2 Close the external Gas canister.
+11.3 Put tap back in it's spot.
+12. Lock up the tap and the liquor cabinet (Don't fogert the liquor in the freezer).
+13. Sweep and mob the area behind the bar.
+14. Make sure all the windows are closed.
+15. Done! Lock the StoKa and thanks for your effort.
 
 Nadat de laatste ronde is geweest worden eventuele lege bierfesjes en glazen
 verzameld en opgeruimd. Verder moet de borrelruimte (gewoonlijk de
@@ -80,6 +99,8 @@ StoKa) geveegd en gedweild worden, en de meubels weer op hun plek gezet
 worden. Verder moet de tap goed schoongemaakt worden, dit houdt in dat
 er heet water door de afvoer gegoten wordt, alsmede langs de taphendel en
 dat er overal met een doek langs gegaan wordt.
+
+## External Borrels
 
 # Financien
 
