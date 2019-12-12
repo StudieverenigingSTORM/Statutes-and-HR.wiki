@@ -19,6 +19,7 @@ Everything related to tech, plus everything which needs to be fixed, tightened o
   * Scoreboards
 * Interactive display / news ticker
 * new codebase for the touchscreen
+* KielderForestPark his alterations for the system
 * Get a working password system for all different accounts
 * display for the bar ([piwall](./piwall))
 * server maintenance
@@ -29,7 +30,7 @@ Everything related to tech, plus everything which needs to be fixed, tightened o
 * Auto trader for coins
 * Setup [NGINX](https://github.com/StudieverenigingSTORM/Wiki/wiki/nginx)
 * Updating Tyfoon
-* verification expenses recouping administration / Online declaration tool
+* verification expenses recouping administration / Online declaration tool (Temporarly suspend due to paid tyfoon system)
 * Setting up our router
 * De arcadekast
 * STORM app
