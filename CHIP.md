@@ -17,6 +17,7 @@ Everything related to tech, plus everything which needs to be fixed, tightened o
   * Additional judgehosts
   * DOMjudge tweaks
   * Scoreboards
+* Computer in console cabinet
 * Interactive display / news ticker
 * new codebase for the touchscreen
 * KielderForestPark his alterations for the system
