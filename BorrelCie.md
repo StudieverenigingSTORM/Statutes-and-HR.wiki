@@ -1,6 +1,8 @@
 This information is in the progress of being translated, please be patient.
 
-**Voorzitter**: Fabian Reinshagen
+**Chairman**: Bente van Noppen
+
+**Vice-Chairman**: Filip Mihai Muntean
 
 **Secretaris**: Lotte Hurkens
 
