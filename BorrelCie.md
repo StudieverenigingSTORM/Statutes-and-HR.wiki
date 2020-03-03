@@ -4,7 +4,7 @@ This information is in the progress of being translated, please be patient.
 
 **Vice-Chairman**: Filip Mihai Muntean
 
-**Secretaris**: Lotte Hurkens
+**Secretary**: Lotte Hurkens
 
 **Treasurer**: Erik Bosch <3
 
