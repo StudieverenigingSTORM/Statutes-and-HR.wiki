@@ -2,7 +2,7 @@ This information is in the progress of being translated, please be patient.
 
 **Voorzitter**: Fabian Reinshagen
 
-**Secretaris**: Bogdan Peter Cercel
+**Secretaris**: Lotte Hurkens
 
 **Penningmeester**: Erik Bosch <3
 
