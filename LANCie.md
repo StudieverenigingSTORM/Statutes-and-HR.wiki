@@ -53,24 +53,24 @@ When someone new signs up:
 * Try to give new members specific tasks for the upcoming LAN, so they have something to do (maybe together with a more experienced member)
 
 # Other stuff
-### Members
+### Members (as of March 2020)
 Erik Baalhuis (president)
-
-Clint Nieuwendijk (treasurer)
-
-Fabian Reinshagen
-
-Jeroen Heijstek
 
 Shane Minnema
 
 Marta Radziszewska
 
-William Mooijer (board liaison)
+William Mooijer
 
-Tom Clement
+Bogdan Cercel
 
-Mikko Makinen
+Sven Lankester
+
+Victor Gavrilovici
+
+Arca
+
+Janus Jansen (board liaison)
 
 ### History
 The LANCie was founded in its current form in 2013 by Leon de Kuiper, Erik Baalhuis, Remco de Brouwer, Gerard van Hoesel, Boris Mulder, Clint Nieuwendijk, and Daniel Maaskant.
