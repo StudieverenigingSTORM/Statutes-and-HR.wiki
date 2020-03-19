@@ -110,7 +110,7 @@ we dan ook niets op. De korting voor niet-leden is het afrondingsverschil,
 omdat vooralsnog de boekenprijzen op euros worden afgerond. In het geval
 van niet-leden is dit altijd naar beneden.
 
-# Financien
+# Financiën
 
 Traditioneel geven de BoekenCie penningen een hoop gelazer. Het is dan ook
 belangrijk alles goed bij te houden. Facturen en creditnotas van de boekhandel dien je altijd op te bergen in de boekenmap of elektronisch goed te ordenen,
