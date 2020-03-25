@@ -6,7 +6,6 @@ Welcome to the Wiki wiki!
 * [BoekenCie](./BoekenCie)
 * [BorrelCie](./BorrelCie)
 * [CHIP](./CHIP)
-* CongressCie
 * [ECie](./ECie)
 * [EducaCie](./EducaCie)
 * [FeestCie](./FeestCie)
