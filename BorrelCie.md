@@ -147,6 +147,7 @@ And after the borrel The fridges and tap should be retrieved, the Tuinzaal needs
 The treasurer of the BorrelCie is responsible for the financial status of the BorrelCie.
 
 ## Expenses and Income
+
 The treasurer keeps the committee and the board of STORM up to date about it. The board, but also the committee itself, need to know if it is following the estimated budget of the year and possibly adapt to the financial situation (by for example increasing of prices). This is traditionally done by the means of a spreadsheet in the BorrelCie Google-drive.
 Here, the BorrelCie-treasurer puts the posts of Income and Expenses into several categories and informs the treasurer of STORM with the newly added information.
 
@@ -161,7 +162,7 @@ Currently there are several services that the BorrelCie makes use of, which the 
 Important: Tell your Committee members to keep their receipts of expenses for the BorrelCie and give them to you (digital or fysical). **Rule is: No receipt, no declaration money**
 
 
-##Inventory: ordering and administration
+## Inventory: ordering and administration
 
 Keeping track of the inventory is traditionally also in the list of the treasurer. This is done in another spreadsheet on the BorrelCie Google-Drive.
 
@@ -210,7 +211,7 @@ The treasurer orders the required stock and keeps it at the level of at least:
 * 1 Box Croix d'Or Sauvignon Blanc (75CL)
 
 
-##Result 
+## Result 
 
 At the end of each quarter the treasurer of STORM receives the result of the committee up to that moment. The treasurer of the committee and of STORM then sync their administration.
 
