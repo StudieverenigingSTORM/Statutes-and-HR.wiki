@@ -146,7 +146,7 @@ And after the borrel The fridges and tap should be retrieved, the Tuinzaal needs
 
 The treasurer of the BorrelCie is responsible for the financial status of the BorrelCie.
 
-**Expenses and Income**
+## Expenses and Income
 The treasurer keeps the committee and the board of STORM up to date about it. The board, but also the committee itself, need to know if it is following the estimated budget of the year and possibly adapt to the financial situation (by for example increasing of prices). This is traditionally done by the means of a spreadsheet in the BorrelCie Google-drive.
 Here, the BorrelCie-treasurer puts the posts of Income and Expenses into several categories and informs the treasurer of STORM with the newly added information.
 
@@ -161,19 +161,21 @@ Currently there are several services that the BorrelCie makes use of, which the 
 Important: Tell your Committee members to keep their receipts of expenses for the BorrelCie and give them to you (digital or fysical). **Rule is: No receipt, no declaration money**
 
 
-**Inventory: ordering and administration**
+##Inventory: ordering and administration
 
 Keeping track of the inventory is traditionally also in the list of the treasurer. This is done in another spreadsheet on the BorrelCie Google-Drive.
 
 Each quarter of the year the treasurer does a counting of the inventory and of its value and communicates this to the committee and the board of STORM.
 
 The treasurer orders the required stock and keeps it at the level of at least:
+
 **Beers**
 * 13 Hertog Jan Pilsner Kegs
 * 2 Hertog Jan Special Kegs
 * 12 Hertog Jan Pilsner Crates
 * 6 Hertog Jan Bastaard Crates
 * 4 (?) Hertog Jan 0.0% Crates (?)
+
 **Liquors**
 * 4 Absolute Vodka
 * 4 Bacardi Carta Blanca
@@ -187,6 +189,7 @@ The treasurer orders the required stock and keeps it at the level of at least:
 **Other**
 * 2 6kg CO2-gas canister
 * 1 Box of plastic cups Hertog Jan
+
 **Soda**
 * 6 trays Coca Cola BLIK (24x33CL)
 * 6 Coca Cola trays  ZERO BLIK (24x33CL)
@@ -199,6 +202,7 @@ The treasurer orders the required stock and keeps it at the level of at least:
 * 2 trays  Schweppes Bitter Lemon Blauw  (24x33CL)
 * 4 trays  Seven Up BLIK (24x33CL)
 * 6 trays  Sourcy Sparcle/ROOD BLIK (24x33CL)
+
 **Wine**
 * 1 Box Croix d'Or BLANC CHARD TERRET (75CL)
 * 1 Box Croix d'Or Pinot Noir ROOD (75CL)
@@ -206,7 +210,7 @@ The treasurer orders the required stock and keeps it at the level of at least:
 * 1 Box Croix d'Or Sauvignon Blanc (75CL)
 
 
-**Result**
+##Result 
 
 At the end of each quarter the treasurer of STORM receives the result of the committee up to that moment. The treasurer of the committee and of STORM then sync their administration.
 
