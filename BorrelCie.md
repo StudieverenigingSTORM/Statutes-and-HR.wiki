@@ -141,22 +141,74 @@ And after the borrel The fridges and tap should be retrieved, the Tuinzaal needs
 * Wine: Amount of bottles
 * Snacks: Amount and variaty of snacks
 
-# Financien
 
-De penningmeester van de BorrelCie is verantwoordelijk voor het in de gaten
-houden van de nanciele status van de BorrelCie. Die moet ervoor zorgen dat
-het bestuur op de hoogte is van hoe het gaat maar ook de commissie zelf moet
-weten hoe de sitatie ervoor staat om ervoor te zorgen dat er tijdig ingegrepen
-kan worden (door middel van prijsverhogingen oid). Verder moeten er tijdig
-facturen gestuurd worden voor geleverde diensten.
+# Finances
 
-**Voorraadbeheer**
+The treasurer of the BorrelCie is responsible for the financial status of the BorrelCie.
 
-Voorraadbeheer is van oudsher een van de taken van de penningmeester van
-de BorrelCie. Dit houdt in dat je bijhoudt wat er nog in voorraad is en wat dit
-waard is. Dit wordt eens in het kwartaal gedaan tijdens de voorraadtelling.
+**Expenses and Income**
+The treasurer keeps the committee and the board of STORM up to date about it. The board, but also the committee itself, need to know if it is following the estimated budget of the year and possibly adapt to the financial situation (by for example increasing of prices). This is traditionally done by the means of a spreadsheet in the BorrelCie Google-drive.
+Here, the BorrelCie-treasurer puts the posts of Income and Expenses into several categories and informs the treasurer of STORM with the newly added information.
 
-**Afrekening**
+Currently there are several services that the BorrelCie makes use of, which the treasurer tracks through the receipts and invoices (ordered by frequency):
+* AbInbev (Expenses, Income)
+* Members of the BorrelCie (Expenses)
+* VU Departments (Income)
+* Makro (Expenses)
+* Tapwacht (Expenses)
+* Other Associations (Lending stuff)
 
-Aan het einde van elk kwartaal verwacht de penningmeester van STORM
-van een afrekening. Dit is veel werk dus moet tijdig mee begonnen worden!
+Important: Tell your Committee members to keep their receipts of expenses for the BorrelCie and give them to you (digital or fysical). **Rule is: No receipt, no declaration money**
+
+
+**Inventory: ordering and administration**
+
+Keeping track of the inventory is traditionally also in the list of the treasurer. This is done in another spreadsheet on the BorrelCie Google-Drive.
+
+Each quarter of the year the treasurer does a counting of the inventory and of its value and communicates this to the committee and the board of STORM.
+
+The treasurer orders the required stock and keeps it at the level of at least:
+**Beers**
+* 13 Hertog Jan Pilsner Kegs
+* 2 Hertog Jan Special Kegs
+* 12 Hertog Jan Pilsner Crates
+* 6 Hertog Jan Bastaard Crates
+* 4 (?) Hertog Jan 0.0% Crates (?)
+**Liquors**
+* 4 Absolute Vodka
+* 4 Bacardi Carta Blanca
+* 2 Gordon's Dry Gin
+* 4 Jagermeister
+* 2 Licor 43
+* 2 Sambuca Isobella
+* 4 Tequila
+* 2 The Famous Grouse Scotch
+* For other liquors 1 bottle should do
+**Other**
+* 2 6kg CO2-gas canister
+* 1 Box of plastic cups Hertog Jan
+**Soda**
+* 6 trays Coca Cola BLIK (24x33CL)
+* 6 Coca Cola trays  ZERO BLIK (24x33CL)
+* 4 trays  Fanta Cassis BLIK (24x33CL)
+* 4 trays  Fanta Orange BLIK (24x33CL)
+* 4 trays  Lipton Ice Tea BLIK (24x33CL)
+* 4 trays  Lipton Ice Tea Green BLIK (24x0.33CL)
+* 12 trays  Power Up Energy blik (24x25CL) (MAKRO)
+* 2 trays  Royal Club Tonic Classic Blik (24x33CL) (MAKRO)
+* 2 trays  Schweppes Bitter Lemon Blauw  (24x33CL)
+* 4 trays  Seven Up BLIK (24x33CL)
+* 6 trays  Sourcy Sparcle/ROOD BLIK (24x33CL)
+**Wine**
+* 1 Box Croix d'Or BLANC CHARD TERRET (75CL)
+* 1 Box Croix d'Or Pinot Noir ROOD (75CL)
+* 1 Box Croix d'Or Rose Syrah (75CL)
+* 1 Box Croix d'Or Sauvignon Blanc (75CL)
+
+
+**Result**
+
+At the end of each quarter the treasurer of STORM receives the result of the committee up to that moment. The treasurer of the committee and of STORM then sync their administration.
+
+Keeping your administration strict and on point results in less work, so be flexible.
+At the end of the year you send the result of the BorrelCie to the treasurer of STORM, who will present this to the members in his result of STORM at the Financial General Assembly.
