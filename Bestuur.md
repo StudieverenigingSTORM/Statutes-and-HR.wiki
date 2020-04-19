@@ -3,3 +3,7 @@
 # Members
 
 # Responsibilities
+
+# Meetings
+
+# General Assembly 
