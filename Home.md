@@ -19,3 +19,5 @@ Welcome to the Wiki wiki!
 * [WebCie](./WebCie)
 
 [Board](./Bestuur)
+SoCo\
+Verificatie Commissie
