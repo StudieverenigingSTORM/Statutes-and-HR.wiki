@@ -21,6 +21,7 @@ The brainSTORM is an event where a lecturer from the AI, IS, CS or Mathematics d
 Afterwards, listen to the lecture, have a drink, and then thank the teacher!\
 Don't forget to clean the StoKa!
 
+
 #Bijlesmailinglijst
 When new members sign up to STORM, they have the option to sign to the "bijlesmailinglijst", or the tutor mailing list. The student can sign up for this mailing list to receive notifications of the next study group session, or if there are any students that are willing to give up their time and help their fellow STORMers with their courses. This mailing list has been functionally dead for many years, and therefore most people don't sign up for it as it isn't mentioned to new members most of the time. In the EducaCie drive, you will find two google forms: one for people who would like tutoring, one for who would like to tutor others. This google form is posted once/twice every semester. These google forms allow to connect people directly as well as using the bijlesmailinglijst.
 
