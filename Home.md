@@ -1,4 +1,4 @@
-Welcome to the Wiki wiki!
+Welcome to the STORM wiki! Here you can find all the information about STORM's committees, as well as information about the Board, SoCo and VC.
 
 ## Committees
 * [AAPPCie](./AAPPCie)
