@@ -7,8 +7,7 @@ Welcome to the Wiki wiki!
 * [BoekenCie](./BoekenCie)
 * [BorrelCie](./BorrelCie)
 * [CHIP](./CHIP)
-* CongressCie
-* [ECie](./ECie)
+* [CareerCie](./ECie)
 * [EducaCie](./EducaCie)
 * [FeestCie](./FeestCie)
 * [InterCom](./InterCom)
@@ -16,8 +15,8 @@ Welcome to the Wiki wiki!
 * [LANCie](./LANCie)
 * LustrumCie
 * PromoCie
-* SportCie
-* StrotKlep
+* Olympus
+* EyeCie
 * [TheeCie](./TheeCie)
 * [WebCie](./WebCie)
 
