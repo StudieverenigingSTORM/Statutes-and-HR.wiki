@@ -18,6 +18,6 @@ Welcome to the Wiki wiki!
 * [TheeCie](./TheeCie)
 * [WebCie](./WebCie)
 
-[Board](./Bestuur)
+[Board](./Bestuur)\
 SoCo\
 Verificatie Commissie
