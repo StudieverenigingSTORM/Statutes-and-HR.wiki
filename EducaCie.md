@@ -1,68 +1,28 @@
-_Mogelijk is deze informatie niet meer 100% correct, elke pagina wordt later dit jaar gecontroleerd en vertaald._
+#Introduction
+The EducaCie is the Educatie Commissie of STORM, a.k.a. the education committee. Since STORM is a study association, the EducaCie organizes everything and anything educational -- brainSTORM, finding a study buddy and organizing group study sessions are all responsibilities of the EducaCie. 
 
-# BrainSTORM
-De bedoeling van een BrainSTORM is dat er een docent een kleine lezing
-geeft over zijn of haar vakgebied. Hiermee willen wij de studenten meer
-zicht geven op wat de docenten van de universiteit zoal doen naast college
-geven. Hierbij komt dat het een mooie gelegenheid is om het contact tussen
-de studenten en staf te bevorderen en om studenten de mogelijkheid te geven
-op een leuke manier iets extras over hun vakgebied te leren. BrainSTORMs
-worden altijd gevolgd door een borrel zodat mensen kunnen napraten onder
-het genot van een biertje. Deze borrel is gratis voor de aanwezigen en wordt
-door de EducaCie bekostigd.
+#brainSTORM
+The brainSTORM is an event where a lecturer from the AI, IS, CS or Mathematics departments gives a lecture of their choice based on something they are passionate about in their field. This does not have to be a lecture based on a course that one of these departments gives. With this, we want to give insight to the students on what else their lecturer do in their daily lives, and to give an additional connection between lecturers and students. The brainSTORM also allows the students to take a break from their studies, but still learning something new. BrainSTORMs are followed by a drink so that people can chat for a little bit afterwards with each other and the professor. The drink is free and funded by the EducaCie. 
 
-Het is de bedoeling dat er elke maand een brainSTORM plaatsvind, wanneer precies hangt af van de andere STORM activiteiten die maand en de beschikbaarheid van de docent. Houdt ook rekening met de brainSTORM die georganiseerd worden door de Ecie, we willen niet meerdere brainSTORMs in 1 week. BrainSTORM worden gewoon in de StoKa gehouden en per brainSTORM is er 1 lid van de EducaCie die hoofdverantwoordelijk is (naast de
-voorzitter van de EducaCie uiteraard), deze persoon heeft vaak ook de communicatie
-met de docent gedaan.
+**brainSTORM To-Do List**
+* Plain the brainSTORM for the next few months in advance/for the next academic year. Think of a course of study for every brainSTORM (there should be variety, and so no department gets left begin). Think together about which lecturer you want to be present. Delegate all the necessary roles to everyone.
+* Contact the lecturer. Plan a date with them and don't forget to ask if they need anything additional (e.g. a whiteboard)
+*As soon as there is a date, it needs to be put in planned activities on the shared Google Calendar.
+*Inform the FCO of alcohol at the event, ask for a cleaning hour just in case (ask your committee liaison to do this)
+*Inform the PromoCie, so posters could be hung up two weeks in advance and a Facebook post is created. The brainSTORM should also be in the monthly mail.
 
-Hierbij een klein takenlijstje voor het plannen van een brainSTORM:
-* Plan in een EducaCie de brainSTORM voor de aankomende paar maanden/
-het hele collegejaar in. Bedenk bij elke brainSTORM een studierichting
-waar de brainSTORM in moet liggen (zorg dat er afwisseling is
-van maand tot maand) en wie zich over deze brainSTORM zal bekommeren.
-Denk ook samen alvast aan wat leuke docenten die benaderd
-kunnen worden.
+**On the Day:**
+*Make sure the StoKa looks presentable.
+*Rearrange seating so that the lecturer can stand by the projected screen.
+*Make sure that the white cloth is hanging properly.
+*Make sure the lecturer has something to drink.
+*Have everything the teacher asked for extra prepared in advance.
 
-* De gekozen persoon kan dan contact opnemen met de docent, tot dat
-er een docent gevonden wordt die kan en wil. Overleg met hem/haar
-een datum en vergeet ook niet te vragen of de docent een blackboard
-wil.
+Afterwards, listen to the lecture, have a drink, and then thank the teacher!\
+Don't forget to clean the StoKa!
 
-* Zodra er een datum is waar de docent op kan, zet deze dan in de
-geplande activiteiten agenda.
+#Bijlesmailinglijst
+When new members sign up to STORM, they have the option to sign to the "bijlesmailinglijst", or the tutor mailing list. The student can sign up for this mailing list to receive notifications of the next study group session, or if there are any students that are willing to give up their time and help their fellow STORMers with their courses. This mailing list has been functionally dead for many years, and therefore most people don't sign up for it as it isn't mentioned to new members most of the time. In the EducaCie drive, you will find two google forms: one for people who would like tutoring, one for who would like to tutor others. This google form is posted once/twice every semester. These google forms allow to connect people directly as well as using the bijlesmailinglijst.
 
-* Neem contact op met de borrelCie voor de borrel na afloop van de brainSTORM
-
-* Vergeet niet om 2 weken van tevoren posters op te hangen en een facebook event aan te maken. Ook moet de brainSTORM in de maandelijkse mail staan.
-
-Op de dag zelf moet je dan nog de StoKa klaar maken voor de brainSTORM:
-
-* Zorg dat de STORMkamer er presentabel uitziet.
-
-* Schuif de banken zodat de docent bij het witte doek kan staan en iedereen hem kan zien.
-
-* Zorg dat het witte doek in de STORMkamer goed hangt.
-
-* Zorg dat de docent te drinken heeft.
-
-* Indien de docent dat wil, zorg dat je een blackboard uit 1 van de lokalen pakt en in de StoKa klaarzet.
-
-Na afloop moet je de StoKa opruimen en de docent bedanken met een klein
-cadeautje!
-
-# Excursies
-
-De Educacie is langzaam de educatieve excersies weer aan het oppakken.
-Hierbij is het belangrijk aan alle studierichtingen te denken! Vorig jaar is er
-een excursie georganiseerd voor LI, naar een "Huis van de toekomst". Dit is
-een mooi voorbeeld van een geschikte excursie. Dit speelt namelijk in op de
-studie en de toekomst waar deze naar toe werkt. Er is advies gevraagd aan
-alle opleidingscommissies dit jaar voor eventuele excursies, helaas is hier geen
-reactie op gekomen. Het gebied van de educatieve excursie is nog vrij nieuw
-voor de educacie en het grootste doel dit jaar is dan ook het nadenken over
-geschikte excursies en draaiboeken maken aan de hand van de ervaringen.
-Tip: Denk eraan dat vanaf het collegejaar 2015-2016 er twee bachelorstudies
-internationaal zijn. Er is dus een hoge kans op deelnemers aan de excursies
-die geen nederlands spreken. Tip: Vroeger organiseerde de educacie ook
-culturele uitjes (musea, theather etc), dit is misschien weer mogelijk. Dit
-moet echter wel in overleg met de AC uitgevoerd worden.
+#Group Study Sessions
+W.I.P.
