@@ -7,10 +7,10 @@ The EducaCie is the Educatie Commissie of STORM, a.k.a. the education committee.
 The brainSTORM is an event where a lecturer from the AI, IS, CS or Mathematics departments gives a lecture of their choice based on something they are passionate about in their field. This does not have to be a lecture based on a course that one of these departments gives. With this, we want to give insight to the students on what else their lecturer do in their daily lives, and to give an additional connection between lecturers and students. The brainSTORM also allows the students to take a break from their studies, but still learning something new. BrainSTORMs are followed by a drink so that people can chat for a little bit afterwards with each other and the professor. The drink is free and funded by the EducaCie. 
 
 **brainSTORM To-Do List**
-* Plain the brainSTORM for the next few months in advance/for the next academic year. Think of a course of study for every brainSTORM (there should be variety, and so no department gets left begin). Think together about which lecturer you want to be present. Delegate all the necessary roles to everyone.\
-* Contact the lecturer. Plan a date with them and don't forget to ask if they need anything additional (e.g. a whiteboard)\
-* As soon as there is a date, it needs to be put in planned activities on the shared Google Calendar.\
-* Inform the FCO of alcohol at the event, ask for a cleaning hour just in case (ask your committee liaison to do this)\
+* Plain the brainSTORM for the next few months in advance/for the next academic year. Think of a course of study for every brainSTORM (there should be variety, and so no department gets left begin). Think together about which lecturer you want to be present. Delegate all the necessary roles to everyone.
+* Contact the lecturer. Plan a date with them and don't forget to ask if they need anything additional (e.g. a whiteboard)
+* As soon as there is a date, it needs to be put in planned activities on the shared Google Calendar.
+* Inform the FCO of alcohol at the event, ask for a cleaning hour just in case (ask your committee liaison to do this)
 * Inform the PromoCie, so posters could be hung up two weeks in advance and a Facebook post is created. The brainSTORM should also be in the monthly mail.
 
 **On the Day:**
