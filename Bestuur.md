@@ -1,1 +1,5 @@
-Ongoing Draft.
+# Introduction
+
+# Members
+
+# Responsibilities
