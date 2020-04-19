@@ -1,3 +1,3 @@
 W.I.P.
 
-For any information please contact intern@storm.vu
+For any questions please contact intern@storm.vu
