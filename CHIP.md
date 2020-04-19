@@ -46,9 +46,10 @@ Everything related to tech, plus everything which needs to be fixed, tightened o
 
 ## Productive gathering
 
-* At least once per month on a Saturday
-* At least once per month on a Thursday
+* At least once per month on a Saturday (Given there is no lockdown)
+* At least once per month on a Thursday (Given there is no lockdown)
 * In 18/19: [Slack](https://stormvu.slack.com)
+* In 19/20: [Slack](https://stormvu.slack.com)
 
 ## Roles:
 
