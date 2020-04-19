@@ -10,10 +10,8 @@ Welcome to the Wiki wiki!
 * [CareerCie](./ECie)
 * [EducaCie](./EducaCie)
 * [FeestCie](./FeestCie)
-* [InterCom](./InterCom)
 * [IntroduxCie](./IntroduxCie)
 * [LANCie](./LANCie)
-* LustrumCie
 * PromoCie
 * Olympus
 * EyeCie
