@@ -18,4 +18,4 @@ Welcome to the Wiki wiki!
 * [TheeCie](./TheeCie)
 * [WebCie](./WebCie)
 
-[Board](./notfound)
+[Board](./Bestuur)
