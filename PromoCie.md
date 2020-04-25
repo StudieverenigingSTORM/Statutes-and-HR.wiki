@@ -20,3 +20,4 @@ The committee consists of these 3 groups, the board of the committee and the lia
 
 # Graphical Designers
 
+Graphical design is a big part of the PromoCie
