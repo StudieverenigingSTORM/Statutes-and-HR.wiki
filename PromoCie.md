@@ -54,7 +54,7 @@ This means that the Social Media manager have editorial rights on the Facebook P
 
 The Social Media Managers are connected with the STORMapp on the STORM-TV in the StoKa. They are connected to a special site, where they simply drag-and-drop the promotional material, which is then shown on the STORM-TV.
 
-# Treasuer
+# Treasurer
 
 The treasurer of the PromoCie is responsible for the financial status of the PromoCie.
 
@@ -98,9 +98,9 @@ To do this, the Secretary has a Minute-template available in the PromoCie Drive.
 
 # Chairman
 
-By statutes, the Chairman is the spokesman of the committee and organizes the meetings of the PromoCie, think of sending the [whenisgood](http://whenisgood.net/) for the meeting and creating the Agenda of the meeting.
+By statutes, the Chairman is the spokesman of the committee and organizes the meetings of the PromoCie. Think of sending the [whenisgood](http://whenisgood.net/) for the meeting and creating the Agenda of the meeting.
 
-Though, the main task of the Chairman is not so much of being the leader of the committee and giving orders, but more of making sure everyone can optimally function in the committee and is having fun while doing. It is possible that friction happens in the committee, or someone is not active anymore. It is the task of the chairman to discuss this with the person(s) of question and find a solution.
+Though, the main task of the Chairman is not so much of being the leader of the committee and giving orders, but more of making sure everyone can optimally function in the committee and is having fun while doing so. It is possible that friction happens in the committee, or someone is not active anymore. It is the task of the chairman to discuss this with the person(s) of question and together find a solution.
 
 # Liaison
 
