@@ -13,7 +13,7 @@ Welcome to the STORM wiki! Here you can find all the information about STORM's c
 * [LANCie](./LANCie)
 * LIMO-Cie-ne
 * [PromoCie](./PromoCie)
-* Olympus
+* Olympus(./Olympus)
 * EyeCie
 * [TheeCie](./TheeCie)
 * [WebCie](./WebCie)
