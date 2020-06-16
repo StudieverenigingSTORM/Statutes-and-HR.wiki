@@ -1,5 +1,3 @@
-This information is in the progress of being completed, please be patient.
-
 **Chairman**: Erik Bosch
 
 **Secretary**: Damla Ural
