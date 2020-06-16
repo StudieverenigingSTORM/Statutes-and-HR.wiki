@@ -32,7 +32,7 @@ When the poster is completed, the Photoshop-file (.psd) and either the JPG or th
 
 At the end of 2019, the PromoCie decided to buy a camera for taking photos at events of STORM. For each event of STORM, the PromoCie has one or two representatives at the event to take photos. They are responsible for the camera and for taking some nice pictures of the event. After the event, they put the pictures on the special section in the Google Drive dedicated to pictures of the events of STORM.
 
-By making pictures, the PromoCie can share how exciting the events were to its members. These pictures are shared on a Google Drive available to the members so they can relive the event. These pictures are also used by the graphical designers to create compilations of pictures for ambiance.
+By making pictures, the PromoCie can share how exciting the events were to its members. These pictures are shared on a [Google Drive](https://drive.google.com/drive/folders/0By_pVKyMVepdMXdlV1pVVWhmUjg?usp=sharing) available to the members so they can relive the event. These pictures are also used by the graphical designers to create compilations of pictures for ambiance in the SToKa.
 
 # Social Media Managers
 
