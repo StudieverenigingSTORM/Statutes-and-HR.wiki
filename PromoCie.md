@@ -22,8 +22,8 @@ The committee consists of these 3 groups, the board of the committee and the lia
 
 Graphical design is a big part of the PromoCie. Committees can send a request for promotional posters to the PromoCie for an event they are organizing. They send the details of the PromoCie, on which one member of the Graphical Designer group takes on the design of the poster.
 
-The poster is made into a Photoshop program like [Adobe Photoshop](https://www.adobe.com/nl/products/photoshop.html?), or the more commonly used free online browser version [Photopea](https://www.photopea.com/)
-An introduction to Photoshop on Photopea on YoutTube can be found [here](https://www.youtube.com/watch?v=4pfdGEnFtUU).
+The poster is made into a Photoshop program like [Adobe Photoshop](https://www.adobe.com/nl/products/photoshop.html?), or the more commonly used free online browser version [Photopea](https://www.photopea.com/).
+An introduction to Photoshop on Photopea on YoutTube can be found [here](https://www.youtube.com/watch?v=4pfdGEnFtUU). 
 On the Google Drive of the PromoCie are several templates for STORM images already available to use in the creation of the posters.
 
 When the poster is completed, the Photoshop-file (.psd) and either the JPG or the PNG-files (.jpg or .png) are uploaded on the PromoCie Google Drive. The poster is then printed out and distributed into the StoKa, on bulliton board near the StoKa and at the Board Room.
