@@ -104,4 +104,5 @@ Though, the main task of the Chairman is not so much of being the leader of the 
 
 # Liaison
 
-The liaison is the Member of the Board of STORM that is attached to the PromoCie. The liaison keeps an eye out on the functioning of the committee, gives updates to the rest of the Board of STORM and can give feedback to the committee if applicable. Traditionally, the liaison is not assigned a task within the PromoCie.
+The liaison is the Member of the Board of STORM that is attached to the PromoCie. The liaison keeps an eye out on the functioning of the committee, gives updates to the rest of the Board of STORM and can give feedback to the committee if applicable.
+Traditionally, the liaison is not assigned a task within the PromoCie other than creating the necessary articles for tickets that are sold for events, merch etc.
