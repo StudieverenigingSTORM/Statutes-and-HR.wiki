@@ -6,6 +6,8 @@
 
 **Liaison**: Bogdan Cercel-Petre (Board 48)
 
+Email: promocie@storm.vu
+
 # Intro
 The PromoCie of STORM is the committee that creates and keeps inventory of all promotional material for the association. 
 Committees of STORM make request to the PromoCie for promotional material for events or other occasions.
