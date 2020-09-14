@@ -26,7 +26,8 @@ As this is still ongoing, most of the documentation is not final, for the ongoin
 - Organise social activities before/after the contest
 
 ### Technical
-Ask either Shane or Michael, this list is just a part of everything which is planned
+Ask either Shane or Michael, this list is just a part of everything which is planned.
+
 Offline:
 - Host a stable DOMjudge server
 - Arrange physical Judges
