@@ -19,6 +19,12 @@ As this is still ongoing, most of the documentation is not final, for the ongoin
 - Youri
 - Michael
 
+### Organisational
+- Meetup with VU organisation, companies, other universities
+- Make sure there's food, room, people, volunteers
+- Streamline the day itself and days before the contest
+- Organise social activities before/after the contest
+
 ### Technical
 Ask either Shane or Michael, this list is just a part of everything which is planned
 Offline:
