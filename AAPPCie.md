@@ -1,10 +1,10 @@
-#AAPP
+# AAPP
 
 CH: Jeroen Heijstek
 TR: -
 SE: Josh Willekes
 
-#Short Advertisement
+## Short Advertisement
 
 The AAPP (Amsterdam Algorithm Programming Preliminaries) Committee organises the preliminaries of the BAPC. The Benelux Algorithm Programming Contest (BAPC) is an annual contest where participants have to solve as many programming assignments as possible in a certain time. Students from different universities from the Netherlands and Belgium participate in this contest. The BAPC is also the preliminary competition for the North-Western Europe Regional Contest (NWERC), which is a version of the BAPC for the whole of North-Western Europe. Last couple of years the AAPPcie also organised a contest for first year students called “AAPje”.
 
