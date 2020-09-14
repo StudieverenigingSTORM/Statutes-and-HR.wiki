@@ -8,6 +8,8 @@ This information is in the progress of being translated, please be patient.
 
 **Treasurer**: Erik Bosch <3
 
+Mail: Borrelcie@storm.vu
+
 # Intro
 Everyone at STORM has a pretty clear idea what the BorrelCie does, but this is often incomplete. Underneath the various tasks of the BorrelCie will be explained. These include tasks like inventory maintenance, filling fridges, organising and managing internal and external borrels, and the finances.  
 
