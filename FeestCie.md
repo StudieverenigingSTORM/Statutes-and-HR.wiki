@@ -1,10 +1,10 @@
 _This page is being updated regularly, but some of the content might be outdated._
 
-**Voorzitter**: Margaux van Geem
+**Chairman**: Margaux van Geem
 
-**Secretaris**: Annalise Fishell
+**Secretary**: Annalise Fishell
   
-**Penningmeester**: Janus Jansen
+**Treasurer**: Janus Jansen
 
 # Intro
 
