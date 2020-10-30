@@ -1,6 +1,6 @@
 _This page is being updated regularly, but some of the content might be outdated._
 
-**Chairman**: Margaux van Geem
+**Chairman**: Margaux Van Geem
 
 **Secretary**: Annalise Fishell
   
