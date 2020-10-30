@@ -31,14 +31,15 @@ This committee determines the theme and helps with the decorations.
 They also give tickets for the party to students that bought a passe partout.
 They pay half the price for a ticket that way.
 
-2. The end party. 
+2. The end party:
 
 The party to close off the year with a blast. 
 This party is often organised at the end of June and will be organised 
 in cooperation with other associations in the WN-building.
 This is a big party and the organisation is best to start in Januari already.
 
-3. Other parties.
+3. Other parties:
+
 In between these parties it is desired to have at least 3 other parties.
 Make sure you organize parties with other associations as well. 
 This is important for the turn-up as well as the bonding between study associations.
