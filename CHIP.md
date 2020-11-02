@@ -57,5 +57,5 @@ Everything related to tech, plus everything which needs to be fixed, tightened o
 
 _Secretary_ Fabian
 
-Chairman Michael
+Chairman Clint
 
