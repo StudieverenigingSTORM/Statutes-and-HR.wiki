@@ -2,7 +2,7 @@ _This page is still to be completed_
 
 **Chairman:** Leon Lusic
 
-**Secretary:** 
+**Secretary:** (acting) Britt van Leeuwen
 
 **Treasurer:** Mac Shigeki Chong
 
