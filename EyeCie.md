@@ -4,7 +4,7 @@ _This page is still to be completed_
 
 **Secretary:** Britt van Leeuwen
 
-**Treasurer:** 
+**Treasurer:** Babak Chawoush
 
 Mail: eyecie@storm.vu
 
