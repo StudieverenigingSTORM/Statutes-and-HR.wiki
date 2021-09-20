@@ -15,7 +15,7 @@ Everyone at STORM has a pretty clear idea what the BorrelCie does, but this is o
 
 # Inventory Management
 
-Underneath are described the various ways in which we do inventory management.
+Below are the various ways in which we do inventory management.
 
 ## Ab InBev at [Ab Inbev](http://webshop-abinbev.com/)
 
@@ -67,13 +67,13 @@ The first shift of every borrel typically starts 30 minutes before the borrel st
 5. Fill the sink attached to the serving bar and put 3 droplets (SMALL DROPLETS otherwise it's foam city) into the water.
 6. Wash all the glasses and put them on the bar, beer glasses at the tap, other glasses at the serving bar.
 7. Clean up the dishes a little for some more space.
-8. Grab the IZettle and the tablet from the koekenkast, start both of them and attach them to chargers.
-9. Log into the IZettle app on the tablet
+8. Grab the iZettle and the tablet from the koekenkast, start both of them and attach them to chargers.
+9. Log into the iZettle app on the tablet
 10. Put on some groovy tracks on the music tablet.
 11. Have a borrel?
 
 ### Bar Shifts
-During the regular bar shifts there's usually one person behind the tap tapping beers to his hearths content. And atleast one other person at the serving bar, taking orders and making shots/cocktails. People can pay by card or cash, but both need to be registered in the IZettle. If you have special drinks or event related things it is wise to put one extra person at the serving bar dedicated to this task.
+During the regular bar shifts there's usually one person behind the tap tapping beers to his hearths content. And atleast one other person at the serving bar, taking orders and making shots/cocktails. People can pay by card or cash, but both need to be registered in the iZettle. If you have special drinks or event related things it is wise to put one extra person at the serving bar dedicated to this task.
 
 ### Closing down
 
@@ -87,12 +87,12 @@ During the regular bar shifts there's usually one person behind the tap tapping 
 8. Sweep and then mob the StoKa.
 8.1 After mobing is done place back all the furniture.
 9. Sweep and mob the hallway if it's very dirty.
-10. Collect trashbags and trow away.
+10. Collect trashbags and throw away.
 11. Clean the tap with boiling water and empty the abyss after cleaning.
 11.1 Close the gas knobs on the keg attachment
 11.2 Close the external Gas canister.
 11.3 Put tap back in it's spot.
-12. Lock up the tap and the liquor cabinet (Don't fogert the liquor in the freezer).
+12. Lock up the tap and the liquor cabinet (Don't forget the liquor in the freezer).
 13. Sweep and mob the area behind the bar.
 14. Make sure all the windows are closed.
 15. Done! Lock the StoKa and thanks for your effort.
@@ -146,7 +146,7 @@ And after the borrel The fridges and tap should be retrieved, the Tuinzaal needs
 
 # Finances
 
-The treasurer of the BorrelCie is responsible for the financial status of the BorrelCie.
+The treasurer of the BorrelCie is responsible for the financial status of the BorrelCie, for the orders of the BorrelCie and the inventory of the BorrelCie.
 
 ## Expenses and Income
 
@@ -170,7 +170,8 @@ Keeping track of the inventory is traditionally also in the list of the treasure
 
 Each quarter of the year the treasurer does a counting of the inventory and of its value and communicates this to the committee and the board of STORM.
 
-The treasurer orders the required stock and keeps it at the level of at least:
+The treasurer orders the required stock and keeps it at that level. 
+Here is an indication of the stock for a normal week.
 
 **Beers**
 * 13 Hertog Jan Pilsner Kegs
