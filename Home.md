@@ -19,8 +19,8 @@ Welcome to the STORM wiki! Here you can find all the information about STORM's c
 * [WebCie](./WebCie)
 
 [Board](./Bestuur)\
-SoCo\
-Verificatie Commissie
+[SoCo](./SoCo)\
+[VC](./VC)\
 
 **Archive**
 Below you will find links to pages of committees that have since ceased their functions.
