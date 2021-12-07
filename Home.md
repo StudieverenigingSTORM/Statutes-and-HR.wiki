@@ -1,4 +1,4 @@
-Welcome to the STORM wiki! Here you can find all the information about STORM's committees, as well as information about the Board, SoCo and VC.
+Welcome to the STORM wiki! Here you can find all the information about STORM's committees, as well as information about the Board, the SoCo, the VC and the FC.
 
 * [AAPPCie](./AAPPCie)
 * [ActiviteitenCie](./Activity-Committee)
@@ -21,6 +21,7 @@ Welcome to the STORM wiki! Here you can find all the information about STORM's c
 [Board](./Bestuur)\
 [SoCo](./SoCo)\
 [VC](./VC)\
+[FC](./FC)
 
 **Archive**
 Below you will find links to pages of committees that have since ceased their functions.
