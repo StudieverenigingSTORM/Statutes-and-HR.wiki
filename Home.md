@@ -11,12 +11,10 @@ Welcome to the STORM wiki! Here you can find all the information about STORM's c
 * [FeestCie](./FeestCie)
 * [IntroduxCie](./IntroduxCie)
 * [LANCie](./LANCie)
-* [LIMO-Cie-ne](./LIMO-Cie-Ne)
 * [PromoCie](./PromoCie)
 * [Olympus](./Olympus)
 * [EyeCie](./EyeCie)
 * [TheeCie](./TheeCie)
-* [WebCie](./WebCie)
 
 [Board](./Bestuur)\
 [SoCo](./SoCo)\
