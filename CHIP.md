@@ -2,12 +2,21 @@
 ## What we do:
 
 Everything related to tech, plus everything which needs to be fixed, tightened or loosened.
+Start up and manage programming or hardware projects for members of STORM to give them working experience or to learn something that they wouldn't come in contact with normally during the study.
 
 ## In progress projects:
 
 * [Setting up a STORM wiki](https://github.com/StudieverenigingSTORM/Wiki/wiki)
 * Renovating the console cabinet.
 * [app for which games to play in the StoKa](./boardgameapp)
+* [New codebase for the K&T system](https://github.com/StudieverenigingSTORM/knt)
+* [Tv application for displaying images and ads](https://github.com/StudieverenigingSTORM/StoKa-TV)
+* LED ambient lighting in the StoKa
+* Foosball automatic score tracking system
+* Minecraft Server
+* Sort-of-sorting Heuristics
+* Mini lockers with NFC
+* Demoscene on Commodore64
 
 ## Ideas for projects:
 
@@ -53,9 +62,9 @@ Everything related to tech, plus everything which needs to be fixed, tightened o
 
 ## Roles:
 
-**Treasurer** Niels
+**Treasurer** Kas
 
-_Secretary_ Fabian
+_Secretary_ Tudor
 
 Chairman Clint
 
