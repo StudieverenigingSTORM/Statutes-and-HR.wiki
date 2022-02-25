@@ -1,9 +1,8 @@
-Welcome to the STORM wiki! Here you can find all the information about STORM's committees, as well as information about the Board, the SoCo, the VC and the FC.
+Welcome to the STORM wiki! Here you can find all the information about STORM's committees, as well as information about the Board, the Application Committee, the Verification Committee and the Financial Committee.
 
 * [AAPPCie](./AAPPCie)
 * [ActiviteitenCie](./Activity-Committee)
 * [BAPCie](./BAPCie)
-* [BoekenCie](./BoekenCie)
 * [BorrelCie](./BorrelCie)
 * [CHIP](./CHIP)
 * [CareerCie](./ECie)
@@ -14,13 +13,14 @@ Welcome to the STORM wiki! Here you can find all the information about STORM's c
 * [PromoCie](./PromoCie)
 * [Olympus](./Olympus)
 * [EyeCie](./EyeCie)
-* [TheeCie](./TheeCie)
+* [T-Cie](./TheeCie)
 
 [Board](./Bestuur)\
-[SoCo](./SoCo)\
-[VC](./VC)\
-[FC](./FC)
+[Application Committee](./SoCo)\
+[Verification Committee](./VC)\
+[Financial Committee](./FC)
 
 **Archive**
 Below you will find links to pages of committees that have since ceased their functions.
+* [BoekenCie](./BoekenCie)
 * [InterCom](./InterCom)
