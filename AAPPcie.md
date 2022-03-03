@@ -1,8 +1,11 @@
 # AAPP
 
 Chair: Lalith Sai
+
 Vice-chair: Mylène Brown-Coleman
+
 Secretary: Ada Vardar
+
 Treasurer: Maciej Sidor
 
 ## Short Advertisement
