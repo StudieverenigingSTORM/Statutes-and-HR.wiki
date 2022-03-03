@@ -1,4 +1,4 @@
-# AAPP
+_This information is in the progress of being translated/updated from [an old, unfinished AAPPcie draaiboek](https://github.com/iMylene/AAPPCie), please be patient._
 
 Chair: Lalith Sai
 
@@ -7,6 +7,9 @@ Vice-chair: Mylène Brown-Coleman
 Secretary: Ada Vardar
 
 Treasurer: Maciej Sidor
+
+# Intro
+The AAPPcie is responsible for the organization of the AAPP (Amsterdam Algorithm Programming Preliminaries), a competitive programming contest for VU students. The committee is also involved with the qualifications of Google Hash Code, delivers coaches for BAPC/NWERC teams, and likes to motivate STORM members to save Christmas during [Advent of Code](https://adventofcode.com).
 
 ## Short Advertisement
 
