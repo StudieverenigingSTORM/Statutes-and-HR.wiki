@@ -8,17 +8,52 @@ Secretary: Ada Vardar
 
 Treasurer: Maciej Sidor
 
+---
 # Intro
 The AAPPcie is responsible for the organization of the AAPP (Amsterdam Algorithm Programming Preliminaries), a competitive programming contest for VU students. The committee is also involved with the qualifications of Google Hash Code, delivers coaches for BAPC/NWERC teams, and likes to motivate STORM members to save Christmas during [Advent of Code](https://adventofcode.com).
 
-# Year Schedule
-
-# Roles/Tasks
-
-## Short Advertisement
-
+---
+# Short Advertisement
 The AAPP (Amsterdam Algorithm Programming Preliminaries) committee organises the preliminaries of the BAPC. The Benelux Algorithm Programming Contest (BAPC) is an annual contest where participants have to solve as many programming assignments as possible in a certain time. Students from different universities from the Netherlands and Belgium participate in this contest. The BAPC is also the preliminary competition for the North-Western Europe Regional Contest (NWERC), which is a version of the BAPC for the whole of North-Western Europe. Last couple of years the AAPPcie also organised a contest for first year students called “AAPje”.
 
 Do you think you can organise a large event, do you want to arrange a location and make sure all the participants have a great day? Or do you want to learn about Linux, servers, installing a lot of desktops or automated judging? Then you should apply to join the AAPPCie. The committee is also suitable for international students and first year students.
 
 find more detailed info on the [AAPP committee website](https://aapp.storm.vu/)
+
+---
+# Year Schedule
+
+## **Bold** = we host the event
+- **Amsterdam Algorithms and Programming Preliminaries (AAPP)**
+    - Period 1 (~ end September/early October)
+- Benelux Algorithms and Programming Contest (BAPC)
+    - Period 1/2 (~ end October/early November)
+- Northwestern European Regional Contest (NWERC)
+    - Period 2 (~ mid-to-late November)
+- **Google Hash Code**
+    - Period 4 (~ end February)
+- **Amsterdam Algorithms and Programming Junior Contest (AAPje)**
+    - Period 5 (~ early May)
+
+
+---
+# Roles/Tasks
+
+## Technical Setup
+  - Shane Minnema
+
+---
+# Hosting a Programming Competition
+
+## Technical Considerations
+We decide what we want on a fresh installation of a linux-based operating system, currently RHEL or Ubuntu. Kindly ask VU-IT if they are willing to sponsor the technical setup at some location on campus. The _Linux Endpoint Automation_ team at VU-IT are genius people who can, and will (_read: might_), make this happen.
+
+### List of things (Work in Progress):
+- operating system
+- editors
+- compilers
+- IDE's
+- browser configuration
+- firewall/ip-tables
+- user/team accounts
+- gui (desktop bg, etc)
