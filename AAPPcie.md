@@ -23,15 +23,21 @@ find more detailed info on the [AAPP committee website](https://aapp.storm.vu/)
 ---
 # Year Schedule
 
-## **Bold** = we host the event
-- **Amsterdam Algorithms and Programming Preliminaries (AAPP)**
+**Bold** = we host the event
+
+_Italic_ = ICPC related event
+- _**Amsterdam Algorithms and Programming Preliminaries (AAPP)**_
     - Period 1 (~ end September/early October)
-- Benelux Algorithms and Programming Contest (BAPC)
+- _Benelux Algorithms and Programming Contest (BAPC)_
     - Period 1/2 (~ end October/early November)
-- Northwestern European Regional Contest (NWERC)
+- _Northwestern European Regional Contest (NWERC)_
     - Period 2 (~ mid-to-late November)
+- Advent of Code (AOC)
+    - Period 2 (~ the whole month of December)
 - **Google Hash Code**
     - Period 4 (~ end February)
+- _ICPC World Finales (WF)_
+    - Period ? (~ end April/May)
 - **Amsterdam Algorithms and Programming Junior Contest (AAPje)**
     - Period 5 (~ early May)
 
