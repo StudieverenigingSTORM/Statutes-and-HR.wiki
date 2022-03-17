@@ -1,12 +1,19 @@
 _This information is in the progress of being translated/updated from [an old, unfinished AAPPcie draaiboek](https://github.com/iMylene/AAPPCie), please be patient._
 
-Chair: Lalith Sai
+# Current Members
 
-Vice-chair: Mylène Brown-Coleman
+| Name | Role/Tasks |
+|------|-----------|
+|Lalith Sai|Chair|
+|Mylène Brown-Coleman|Vice-chair|
+|Ada Vardar|Secretary|
+|Maciej Sidor|Treasurer|
+|Martynas Rimkevičius|Liaison|
+|Shane Minnema|Tech|
+|Mylène Martodihardjo| |
+|Seeun Park| |
+|Tristan Vermeulen| |
 
-Secretary: Ada Vardar
-
-Treasurer: Maciej Sidor
 
 ---
 # Intro
