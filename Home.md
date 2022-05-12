@@ -6,6 +6,7 @@ Welcome to the STORM committee wiki! Here you can find all the information about
 * [BorrelCie](./BorrelCie)
 * [CHIP](./CHIP)
 * [CareerCie](./ECie)
+* [Cookie](./Cookie)
 * [DiversityCie](./DiversityCie)
 * [EducaCie](./EducaCie)
 * [FeestCie](./FeestCie)
