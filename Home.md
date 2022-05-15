@@ -16,7 +16,7 @@ Welcome to the STORM committee wiki! Here you can find all the information about
 * [PromoCie](./PromoCie)
 * [T-Cie](./TheeCie)
 
-[Board](./Bestuur)\
+[Board](./Board)\
 [Application Committee](./SoCo)\
 [Verification Committee](./VC)\
 [Financial Committee](./FC)
