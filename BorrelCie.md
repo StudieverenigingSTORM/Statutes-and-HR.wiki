@@ -57,43 +57,43 @@ For the daily sales of drinks and snacks, we use our K&T system. Everyone who is
 
 The first shift of every borrel typically starts 30 minutes before the borrel starts, if a borrel has a lot of decorations planned keep in mind that you might need more time or more pairs of hands to complete all the tasks in time.
 
-1. There need to be 6 kegs in the bar, and 7 in the keg cooler. These preferably need to be put in the day in advance since it takes a couple hours for a keg to fully cooldown.
+1. There need to be 6 kegs in the bar, and 7 in the keg cooler. These should be put in the day in advance since it takes a couple of hours for a keg to fully cool down.
 2. The bar needs to be put in the right spot and the handles unlocked (keys in koekenkast).
 2.1. Unlock the liquor cabinet
-2.2. Put the jagermeister and vodka in the freezer.
+2.2. Put the Jagermeister and vodka in the freezer.
 3. The external gas bottle needs to be opened, and the little red knobs on the keg attaching mechanism need to be turned in line with the tubing.
-4. Tables, chairs and couches need to be removed from the StoKa, usually you can leave a couple couches, it depends on how busy it will get that borrel.
+4. Tables, chairs, and couches need to be removed from the StoKa, usually you can leave the red couch, it depends on how busy it will get that borrel.
 4.5 Put up some standing tables.
 5. Fill the sink attached to the serving bar and put 3 droplets (SMALL DROPLETS otherwise it's foam city) into the water.
-6. Wash all the glasses and put them on the bar, beer glasses at the tap, other glasses at the serving bar.
+6. Wash all the glasses and put them on the bar, beer glasses at the tap, and other glasses at the serving bar.
 7. Clean up the dishes a little for some more space.
-8. Grab the iZettle and the tablet from the koekenkast, start both of them and attach them to chargers.
+8. Grab the iZettle and the tablet from the board room (WN T0.28), start both of them, and attach them to chargers.
 9. Log into the iZettle app on the tablet
 10. Put on some groovy tracks on the music tablet.
 11. Have a borrel?
 
 ### Bar Shifts
-During the regular bar shifts there's usually one person behind the tap tapping beers to his hearths content. And atleast one other person at the serving bar, taking orders and making shots/cocktails. People can pay by card or cash, but both need to be registered in the iZettle. If you have special drinks or event related things it is wise to put one extra person at the serving bar dedicated to this task.
+During the regular bar shifts there's usually one person behind the tap tapping beers to their heart's content. Also, at least one other person at the serving bar, taking orders, making shots/cocktails, and washing glasses. People can pay by card or cash, but both must be registered in the iZettle. If you have special drinks or event related things it is wise to put one extra person at the serving bar dedicated to this task.
 
 ### Closing down
 
 1. Call the last round, about 30 minutes before everyone needs to be out of the building, and make all new drinks in plastic cups instead of glass.
-2. Put all the glass on the servingbar, and clean the metal grate they normally stand on (Also clean the inside of the grate).
-3. Collect and wash empty glasses and put them back on the grate.
+2. Put all the glass on the servingbar, and clean the metal grate (Also clean the inside of the grate).
+3. Collect and wash empty glasses and put them back in the crates.
 4. Collect empty kegs and move them into storage.
 5. Clean out the glass and paper bins.
 6. 15 minutes before building closes make everyone pour their drink in plastic if they where still holding glass.
-7. Start instructing people to get out of the building/ go to a bar in the city/Uilenstede.
-8. Sweep and then mob the StoKa.
-8.1 After mobing is done place back all the furniture.
-9. Sweep and mob the hallway if it's very dirty.
+7. Start instructing people to get out of the building/go to another bar.
+8. Sweep and then mop the StoKa.
+8.1 After moping is done place back all the furniture.
+9. Sweep and mop the hallway if it's very dirty.
 10. Collect trashbags and throw away.
 11. Clean the tap with boiling water and empty the abyss after cleaning.
 11.1 Close the gas knobs on the keg attachment
 11.2 Close the external Gas canister.
 11.3 Put tap back in it's spot.
 12. Lock up the tap and the liquor cabinet (Don't forget the liquor in the freezer).
-13. Sweep and mob the area behind the bar.
+13. Sweep and mop the area behind the bar.
 14. Make sure all the windows are closed.
 15. Done! Lock the StoKa and thanks for your effort.
 
@@ -113,13 +113,13 @@ And after the borrel The fridges should be retrieved and a new count should be m
 * Wine: Amount of bottles
 
 
-### BulBorrel Borrel
+### BulBorrel
 
 The Bulborrels are an event that we as STORM organize for the VU. They are organized for the students that gruadated their bachelor or masters. Since these ex-students are usually bringing their family to the borrel it needs to look a little fancy.
 
 Below is a list of things that need to be present (in the future amounts per people will be added)
 
-* Food: Cake, sausages, Cookies, Chips
+* Food: Cake, Sausages, Cookies, Chips, Cheese cubes, Borrelnootjes
 * Sodas
 * Tap with beer
 * Wine: White, Red, Rose, Prosseco
@@ -135,7 +135,7 @@ For the bulborrels we use the same format:
 * Snacks: Amount and variaty of snacks
 
 If during the borrel something runs out and it is refilled it should be reported in the WhatsApp as follows + Amount of Thing. Example : +24 soda.
-And after the borrel The fridges and tap should be retrieved, the Tuinzaal needs to be swept if there's a lot of things on the floor, and a new count should be made in the following format of what is left.
+And after the borrel the fridges and tap should be retrieved, the Tuinzaal needs to be swept if there's a lot of things on the floor, and a new count should be made in the following format of what is left.
 
 * After Bulborrel INSERT_DATE_HERE
 * Soda: Amount of cans
@@ -161,7 +161,7 @@ Currently there are several services that the BorrelCie makes use of, which the 
 * Tapwacht (Expenses)
 * Other Associations (Lending stuff)
 
-Important: Tell your Committee members to keep their receipts of expenses for the BorrelCie and give them to you (digital or fysical). **Rule is: No receipt, no declaration money**
+Important: Tell your Committee members to keep their receipts of expenses for the BorrelCie and give them to you (digital or physical). **Rule is: No receipt, no declaration money**
 
 
 ## Inventory: ordering and administration
