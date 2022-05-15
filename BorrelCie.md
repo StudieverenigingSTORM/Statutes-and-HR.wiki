@@ -5,11 +5,11 @@ Everyone at STORM has a pretty clear idea of what the BorrelCie does, but this i
 
 Below are the various ways in which we do inventory management.
 
-## Ab InBev at [Ab Inbev](http://webshop-abinbev.com/)
+## [Ab Inbev](http://webshop-abinbev.com/)
 
 Since 2014 we have had a contract with Ab Inbev which can be located on the BorrelCie Google Drive. In essence, it says that we should order our beer and soda with them except for drinks they don't have in inventory. The orders have to be given before Monday at noon, and then delivery is on the following Tuesday. For the deliveries, they normally call half an hour before they arrive, at which point the empty kegs and beer crates need to be loaded up onto the gray cart with metal side walls which can currently be found in the WN basement. After these loaded carts are exchanged with Ab Inbev for carts with full kegs, crates of beer, soda, and liquor. Which then need to be put away in their various storage closets.
 
-## Makro at [Makro](https://horecabezorgservice.makro.nl/shop/)
+## [Makro](https://horecabezorgservice.makro.nl/shop/)
 
 We used to do all our shopping here, but these days we just order snacks and energy drinks here. We usually order here once every two months, so if you have a suggestion for a type of snack it might take a while before we have them in stock. The snacks are stored in the "Koekenkast" together with various other bits and bobs.
  
