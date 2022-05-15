@@ -2,19 +2,19 @@
 
 # Members
 
-Cosmin Stefan Balmoș - `**Chairman**`
+Cosmin Stefan Balmoș - _Chairman_
 
-Debby Bouma			Secretary
+Debby Bouma - _Secretary_
 
-Kasparas Giniotis		Treasurer
+Kasparas Giniotis - _Treasurer_
 
-Filip Muntean			Commissioner of External Relations
+Filip Muntean - _Commissioner of External Relations_
 
-Annalise Fishell		Commissioner of Internal Relations
+Annalise Fishell - _Commissioner of Internal Relations_
 
-Martynas Rimkevičius	        Vice-Chairman
+Martynas Rimkevičius - _Vice-Chairman_
 
-Myrthe Dijk			General Member
+Myrthe Dijk - _General Member_
 
 # Responsibilities
 
