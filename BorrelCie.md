@@ -1,15 +1,3 @@
-This information is in the progress of being translated, please be patient.
-
-**Chairman**: Fabian Reinshagen
-
-**Vice-Chairman**: Bente van Noppen
-
-**Secretary**: Albert Wiggers
-
-**Treasurer**: Tudor Roman
-
-Mail: Borrelcie@storm.vu
-
 # Intro
 Everyone at STORM has a pretty clear idea of what the BorrelCie does, but this is often incomplete. Underneath the various tasks of the BorrelCie will be explained. These include tasks like inventory maintenance, filling fridges, organizing and managing internal and external borrels, and the finances.  
 
@@ -220,3 +208,15 @@ At the end of each quarter, the treasurer of STORM receives the result of the co
 
 Keeping your administration strict and on point results in less work, so be flexible.
 At the end of the year, you send the result of the BorrelCie to the treasurer of STORM, who will present this to the members in his result of STORM at the Financial General Assembly.
+
+# Current Members and Contact
+
+**Chairman**: Fabian Reinshagen
+
+**Vice-Chairman**: Bente van Noppen
+
+**Secretary**: Albert Wiggers
+
+**Treasurer**: Tudor Roman
+
+Mail: Borrelcie@storm.vu
