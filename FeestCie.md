@@ -1,10 +1,22 @@
 _This page is being updated regularly, but some of the content might be outdated._
 
-**Chairman**: Margaux Van Geem
+| Name | Role/Tasks |
+|------|-----------|
+|Britt van Leeuwen|Chair|
+|Thea Verburg|Vice-Chair|
+|Dat Le|Secretary|
+|Janus Jansen|Treasurer|
+|Annalise Fishell|Liaison|
+|Christian Zwinkels-Valero|
+|Laura Stampf|
+|Lorenzo Cadenas|
+|Marcia van der Poel|
+|Margaux van Geem|
+|Nikolina Micek|
+|Sofia Konovalova|
+|Gala Cado|
+|Laura Duits|
 
-**Secretary**: Annalise Fishell
-  
-**Treasurer**: Janus Jansen
 
 # Intro
 
