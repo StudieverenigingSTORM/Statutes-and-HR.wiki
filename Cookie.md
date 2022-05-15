@@ -11,7 +11,10 @@
 
 ---
 # Info
-Hello, I made this page because I kept forgetting who the treasurer was. nice nice, currently updating the wiki so this was helpful :)
+Hello, I made this page because I kept forgetting who the treasurer was.
 -Hoed
+
+nice nice, currently updating the wiki so this was helpful :)
+-Annalise
 
 ---
