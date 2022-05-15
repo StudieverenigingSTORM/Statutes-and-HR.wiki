@@ -1,3 +1,9 @@
+# Intro
+
+# Goals
+
+# Current Projects
+
 # Members
 | Name | Role/Tasks |
 |------|-----------|
@@ -17,7 +23,3 @@
 |Ksenija Klimova|
 |Thea Verburg|
 |Elisa Bermejo Casla|
-
-# Goals
-
-# Current Projects
