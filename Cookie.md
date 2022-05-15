@@ -2,16 +2,16 @@
 
 | Name | Role/Tasks |
 |------|-----------|
-|Hoed & Fabi |Chair|
+|Jeroen Heijstek & Fabian Reinshagen|Chair|
 |Albert Wiggers|Secretary|
-|Sofia|Treasurer|
-|Cosmin|Liaison|
-|Wilkin|
-|Britt|
+|Sofia Konovalova|Treasurer|
+|Cosmin Stefan Balmoș|Liaison|
+|Wilkin van Roosmalen|
+|Britt van Leeuwen|
 
 ---
 # Info
-Hello, I made this page because I kept forgetting who the treasurer was.
+Hello, I made this page because I kept forgetting who the treasurer was. nice nice, currently updating the wiki so this was helpful :)
 -Hoed
 
 ---
