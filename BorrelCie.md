@@ -1,17 +1,17 @@
 This information is in the progress of being translated, please be patient.
 
-**Chairman**: Bente van Noppen
+**Chairman**: Fabian Reinshagen
 
-**Vice-Chairman**: Filip Mihai Muntean
+**Vice-Chairman**: Bente van Noppen
 
-**Secretary**: Lotte Hurkens
+**Secretary**: Albert Wiggers
 
-**Treasurer**: Erik Bosch <3
+**Treasurer**: Tudor Roman
 
 Mail: Borrelcie@storm.vu
 
 # Intro
-Everyone at STORM has a pretty clear idea what the BorrelCie does, but this is often incomplete. Underneath the various tasks of the BorrelCie will be explained. These include tasks like inventory maintenance, filling fridges, organising and managing internal and external borrels, and the finances.  
+Everyone at STORM has a pretty clear idea of what the BorrelCie does, but this is often incomplete. Underneath the various tasks of the BorrelCie will be explained. These include tasks like inventory maintenance, filling fridges, organizing and managing internal and external borrels, and the finances.  
 
 # Inventory Management
 
@@ -19,7 +19,7 @@ Below are the various ways in which we do inventory management.
 
 ## Ab InBev at [Ab Inbev](http://webshop-abinbev.com/)
 
-Since 2014 we have a contract with Ab Inbev which can be located on the BorrelCie Google Drive. In essence it say that we should order our beer and soda with them with the exception of energy drink. The orders have to be given trough before Monday 12:00, and then delivery is on the Tuesday. For the deliveries they normally call half an hour before they arrive, at which point the empty kegs and beer crates need to be loaded up onto the gray cart with metal side walls which can currently be found in the WN basement. After these loaded carts are exchanged with Ab Inbev for carts with full kegs, crates of beer, soda, and liquor. Which then need to be put away in their various storage closets.
+Since 2014 we have had a contract with Ab Inbev which can be located on the BorrelCie Google Drive. In essence, it says that we should order our beer and soda with them with the exception of drinks they don't have in inventory. The orders have to be given before Monday at 12:00, and then delivery is on the following Tuesday. For the deliveries, they normally call half an hour before they arrive, at which point the empty kegs and beer crates need to be loaded up onto the gray cart with metal side walls which can currently be found in the WN basement. After these loaded carts are exchanged with Ab Inbev for carts with full kegs, crates of beer, soda, and liquor. Which then need to be put away in their various storage closets.
 
 ## Makro at [Makro](https://horecabezorgservice.makro.nl/shop/)
 
@@ -31,19 +31,19 @@ Very occasionally we order at the Albert Heijn, this is usually only done for em
 
 ## VU Bus
 
-Incase you require a van to move a lot of objects for BorrelCie activities a van can be rented from the VU. This officially has to be requested 3 working days in advance at the student desk in the main building under the category "facilitaire zaken". Voor this you need to "kostenplaatsnummer" from STORM, you also need to have a driving license with you.
+In case you require a van to move a lot of objects for BorrelCie activities a van can be rented from the VU. This officially has to be requested 3 working days in advance at the student desk in the main building under the category "facilitaire zaken". For this you need to "kostenplaatsnummer" from STORM, you also need to have a driving license with you. Commonly we also use a members car or a Diks van.
 
 
 # K&T-list
 
 ## Rules K&T-list
 
-For the daily sales of drinks and snacks we use our K&T system. Everyone who is a member or donor of STORM can let them selfs be put in this list and make use of the system. When they buy something they can put it on their name in the list. There are a couple rules however.
+For the daily sales of drinks and snacks, we use our K&T system. Everyone who is a member or donor of STORM can let themselves be put on this list and make use of the system. When they buy something they can put it on their name on the list. However, here are a couple of rules.
 
 1. Only members and donors of STORM may use this system.
 2. During the desk hour (working days 12:45-13:30) you can sign-up free of charge.
-3. During the desk hour you can put money on your account by cash or pin.
-4. You can always put money on your account trough the [STORM webshop](http://stormwebshop.nl/K-en-T)
+3. During the desk hour you can put money in your account by cash or pin.
+4. You can always put money on your account through the [STORM webshop](http://stormwebshop.nl/K-en-T)
 5. Not marking a consumption on your account is theft.
 6. Marking a cheaper consumption is theft.
 7. You can let yourself be removed from the list during desk hours.
