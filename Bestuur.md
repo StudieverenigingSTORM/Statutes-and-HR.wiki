@@ -2,7 +2,7 @@
 
 # Members
 
-Cosmin Stefan Balmoș	        Chairman
+Cosmin Stefan Balmoș - `**Chairman**`
 
 Debby Bouma			Secretary
 
