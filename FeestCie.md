@@ -1,22 +1,5 @@
 _This page is being updated regularly, but some of the content might be outdated._
 
-| Name | Role/Tasks |
-|------|-----------|
-|Britt van Leeuwen|Chair|
-|Thea Verburg|Vice-Chair|
-|Dat Le|Secretary|
-|Janus Jansen|Treasurer|
-|Annalise Fishell|Liaison|
-|Christian Zwinkels-Valero|
-|Laura Stampf|
-|Lorenzo Cadenas|
-|Marcia van der Poel|
-|Margaux van Geem|
-|Nikolina Micek|
-|Sofia Konovalova|
-|Gala Cado|
-|Laura Duits|
-
 
 # Intro
 
@@ -89,3 +72,21 @@ Once a month a mailing list is sent by STORM to all members including all the pl
 # Cooperation with other associations
 
 It is not unknown that other study associations are sometimes less capable in the organization of an event. STORM organizes most of the cooperated parties, so ensure that it is clear who does what and that the costs are divided. We are one of the few associations that is able to provide alone the necessary money.  However, make sure to get money from the other partner associations first, before paying for the venue. To guarantee that, always make a contract with the associations. There are examples in the FeestCie Drive.
+
+# Current Members
+| Name | Role/Tasks |
+|------|-----------|
+|Britt van Leeuwen|Chair|
+|Thea Verburg|Vice-Chair|
+|Dat Le|Secretary|
+|Janus Jansen|Treasurer|
+|Annalise Fishell|Liaison|
+|Christian Zwinkels-Valero|
+|Laura Stampf|
+|Lorenzo Cadenas|
+|Marcia van der Poel|
+|Margaux van Geem|
+|Nikolina Micek|
+|Sofia Konovalova|
+|Gala Cado|
+|Laura Duits|
