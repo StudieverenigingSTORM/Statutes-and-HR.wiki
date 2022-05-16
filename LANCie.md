@@ -1,3 +1,5 @@
+_This page is being updated regularly, but some of the content might be outdated._
+
 This is the LAN Committee. It commits LANs.
 
 # LAN organisation
