@@ -1,10 +1,12 @@
-_It is possible for this information to not be 100% correct. If you have questions about this committee, ask somebody you know who is in this committee or send an email to ac@storm.vu_
+_This page is being updated regularly, but some of the content might be outdated._
 
 **Chair(wo)man:** Margaux van Geem
 
 **Secretary:** 	Isabella Hoppe
 
 **Treasurer:** Francesca Calendora
+
+Mail: ac@storm.vu
 
 # Intro
 

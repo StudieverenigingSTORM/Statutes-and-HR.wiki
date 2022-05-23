@@ -1,8 +1,8 @@
-# CHIP (Commissie Hopeloze Informatie Projecten)
+# Committee for Helpless IT Projects
 ## What we do:
 
 Everything related to tech, plus everything which needs to be fixed, tightened or loosened.
-Start up and manage programming or hardware projects for members of STORM to give them working experience or to learn something that they wouldn't come in contact with normally during the study.
+Startup and manage programming or hardware projects for members of STORM to give them working experience or to learn something that they wouldn't come in contact with normally during the study.
 
 ## In progress projects:
 

@@ -2,18 +2,18 @@ Welcome to the STORM committee wiki! Here you can find all the information about
 
 * [AAPPCie](./AAPPCie)
 * [ActiviteitenCie](./Activity-Committee)
-* [BAPCie](./BAPCie)
 * [BorrelCie](./BorrelCie)
-* [CHIP](./CHIP)
 * [CareerCie](./ECie)
+* [CHIP](./CHIP)
 * [Cookie](./Cookie)
 * [DiversityCie](./DiversityCie)
 * [EducaCie](./EducaCie)
+* [EyeCie](./EyeCie)
 * [FeestCie](./FeestCie)
 * [IntroduxCie](./IntroduxCie)
 * [LANCie](./LANCie)
+* [LustrumCie](./LustrumCie)
 * [PromoCie](./PromoCie)
-* [EyeCie](./EyeCie)
 * [T-Cie](./TheeCie)
 
 [Board](./Bestuur)\
@@ -26,3 +26,4 @@ Below you will find links to pages of committees that have since ceased their fu
 * [BoekenCie](./BoekenCie)
 * [InterCom](./InterCom)
 * [Olympus](./Olympus)
+* [BAPCie](./BAPCie)

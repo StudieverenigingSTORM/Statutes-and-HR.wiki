@@ -1,4 +1,4 @@
-_Mogelijk is deze informatie niet meer 100% correct, elke pagina wordt later dit jaar gecontroleerd en vertaald._
+_This page is being updated regularly, but some of the content might be outdated._
 
 **Voorzitter:** Pleun Veenendaal
 
