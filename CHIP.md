@@ -4,22 +4,25 @@
 Everything related to tech, plus everything which needs to be fixed, tightened or loosened.
 Startup and manage programming or hardware projects for members of STORM to give them working experience or to learn something that they wouldn't come in contact with normally during the study.
 
-## In progress projects:
+## Projects:
+* More up to date is [This cool table](https://docs.google.com/spreadsheets/d/1qprLSop9M9q01qu-dY4tgHp5n3ilY5QdUwKC2e4ELNU/edit?usp=sharing)
 
-* [Setting up a STORM wiki](https://github.com/StudieverenigingSTORM/Wiki/wiki)
-* Renovating the console cabinet.
-* [app for which games to play in the StoKa](./boardgameapp)
-* [New codebase for the K&T system](https://github.com/StudieverenigingSTORM/knt)
-* [TV application for displaying images and ads](./StoKa-TV)
-* LED ambient lighting in the StoKa
-* Foosball automatic score tracking system
-* Minecraft Server
-* Sort-of-sorting Heuristics
-* Mini lockers with NFC
-* Demoscene on Commodore64
+[] [Setting up a STORM wiki](https://github.com/StudieverenigingSTORM/Wiki/wiki)
+[] Renovating the console cabinet.
+[] [app for which games to play in the StoKa](./boardgameapp)
+[] [New codebase for the K&T system](https://github.com/StudieverenigingSTORM/knt)
+[] [TV application for displaying images and ads](./StoKa-TV)
+[] LED ambient lighting in the StoKa
+[] Foosball automatic score tracking system
+[] Minecraft Server
+[] Sort-of-sorting Heuristics
+[] Mini lockers with NFC
+[] Demoscene on Commodore64
 
 ## Ideas for projects:
+* Check out: [This cool table](https://docs.google.com/spreadsheets/d/1qprLSop9M9q01qu-dY4tgHp5n3ilY5QdUwKC2e4ELNU/edit?usp=sharing)
 
+Legacy ideas include:
 * Repair the touch functionality of the touchscreen (ongoing never-ending story)
 * Programming competitions
   * Local domjudge server
