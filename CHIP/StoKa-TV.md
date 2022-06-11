@@ -58,7 +58,7 @@ services:
     hostname: backend
     restart: always
     volumes:
-      - "<REDACTED>/stoka-tv-media:/srv/media:Z"
+      - "/home/<REDACTED>/stoka-tv-media:/srv/media:Z"
     build:
       context: ./backend
     environment:
@@ -77,4 +77,20 @@ services:
       context: ./frontend
     ports:
       - 3101:80
+```
+
+### Syncing from Google Drive
+1. Get root_folder_id from a Google Drive URL (https://drive.google.com/drive/u/0/folders/<root_folder_id>)
+2. Follow the [rclone documentation](https://rclone.org/drive/#service-account-support) to create a service account file in the [Google Cloud console](https://console.cloud.google.com/iam-admin) and download the private key as a JSON file.
+3. Set up a new entry in the rclone configuration file
+```
+[google-drive-stoka-tv]
+type = drive
+scope = drive
+root_folder_id = <root_folder_id>
+service_account_file = <path/to/service_account_file.json>
+```
+4. Add a new CRON job that runs every five minutes by running `crontab -e` and adding the following line using the email address of the corresponding Google Drive accounts:
+```
+# */5 * * * * rclone sync google-drive-stoka-tv: ~/stoka-tv-media --drive-impersonate <REDACTED>
 ```
