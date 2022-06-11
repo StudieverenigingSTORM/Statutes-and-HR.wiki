@@ -58,10 +58,7 @@ services:
     hostname: backend
     restart: always
     volumes:
-      - type: volume
-        source: ${MEDIA_VOL}
-        target: /srv/media
-        read_only: true
+      - "<REDACTED>/stoka-tv-media:/srv/media:Z"
     build:
       context: ./backend
     environment:
