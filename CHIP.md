@@ -12,6 +12,7 @@ Startup and manage programming or hardware projects for members of STORM to give
 * [ ] [app for which games to play in the StoKa](./boardgameapp)
 * [ ] [New codebase for the K&T system](https://github.com/StudieverenigingSTORM/knt)
 * [x] [TV application for displaying images and ads](./StoKa-TV)
+* [x] [A live display of the number of new members for each committee](https://github.com/StudieverenigingSTORM/live-committee-signups)
 * [ ] LED ambient lighting in the StoKa
 * [ ] Foosball automatic score tracking system
 * [ ] Minecraft Server
