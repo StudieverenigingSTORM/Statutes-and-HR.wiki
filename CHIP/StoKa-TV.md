@@ -4,9 +4,9 @@ The code is available in [this repository](https://github.com/StudieverenigingST
 
 ## Instructions
 * Create a deployment with `podman-compose -f deployment-compose.yaml up --build -d`.  
-(Before logging out you might need to run `loginctl enable-linger $UID` to avoid the container being stopped.)
-* Remove a deployment with `podman-compose -f deployment-compose.yaml down`.
-* To check if the app is ready, you can check if the ports 3100, 3101 and 3102 are open using `sudo netstat -tulpna | grep LISTEN`.
+(Before logging out you might need to run `loginctl enable-linger $UID` to avoid the container being stopped.)  
+* Remove a deployment with `podman-compose -f deployment-compose.yaml down`.  
+* To check if the app is ready, you can check if the ports 3100, 3101 and 3102 are open using `sudo netstat -tulpna | grep LISTEN`.  
 * If you change the nginx config, you should run `sudo nginx -s reload`.
 
 ## Files for deployment
@@ -102,10 +102,11 @@ services:
 ```
 
 ### ~~Syncing from Google Drive~~ (deprecated)
-(⚠️ This is not necessary when using direct file upload through [filegator](https://filegator.io/))
-1. Get root_folder_id from a Google Drive URL (https://drive.google.com/drive/u/0/folders/<root_folder_id>)
-2. Follow the [rclone documentation](https://rclone.org/drive/#service-account-support) to create a service account file in the [Google Cloud console](https://console.cloud.google.com/iam-admin) and download the private key as a JSON file.
-3. Set up a new entry in the rclone configuration file
+(⚠️ This is not necessary when using direct file upload through [filegator](https://filegator.io/). Access can be recovered by opening a shell in the container and following the instructions [here](https://docs.filegator.io/accounts.html#resetting-admins-password).)
+
+1. Get root_folder_id from a Google Drive URL (https://drive.google.com/drive/u/0/folders/<root_folder_id>)  
+2. Follow the [rclone documentation](https://rclone.org/drive/#service-account-support) to create a service account file in the [Google Cloud console](https://console.cloud.google.com/iam-admin) and download the private key as a JSON file.  
+3. Set up a new entry in the rclone configuration file.  
 ```
 [google-drive-stoka-tv]
 type = drive
