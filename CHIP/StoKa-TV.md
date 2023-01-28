@@ -36,10 +36,14 @@ server {
   }
 
   location / {
+    access_log off;
+    expires 1h;
     proxy_pass http://localhost:3101;
   }
 
   location /api {
+    access_log off;
+    expires 1h;
     proxy_pass http://localhost:3100;
   }
 
