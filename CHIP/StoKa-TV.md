@@ -6,7 +6,7 @@ The code is available in [this repository](https://github.com/StudieverenigingST
 * Create a deployment with `podman-compose -f deployment-compose.yaml up --build -d`.  
 (Before logging out you might need to run `loginctl enable-linger $UID` to avoid the container being stopped.)
 * Remove a deployment with `podman-compose -f deployment-compose.yaml down`.
-* To check if the app is ready, you can check if the ports 3100 and 3101 are open using `sudo netstat -tulpna | grep LISTEN`.
+* To check if the app is ready, you can check if the ports 3100, 3101 and 3102 are open using `sudo netstat -tulpna | grep LISTEN`.
 * If you change the nginx config, you should run `sudo nginx -s reload`.
 
 ## Files for deployment
@@ -43,6 +43,10 @@ server {
     proxy_pass http://localhost:3100;
   }
 
+  location /admin {
+      proxy_pass http://localhost:3102/;
+  }
+
   ssl_certificate <REDACTED>;
   ssl_certificate_key <REDACTED>;
 }
@@ -53,18 +57,32 @@ server {
 # Deployment compose file:
 version: '3.8'
 
+volumes:
+  media:
+
 services:
+  admin:
+    hostname: admin
+    image: filegator/filegator
+    restart: unless-stopped
+    volumes:
+      - media:/var/www/filegator/repository
+      # Persist configuration (credentials, etc.)
+      - /var/www/filegator/private
+    ports:
+      - 3102:8080
+
   backend:
     hostname: backend
     restart: always
     volumes:
-      - "/home/<REDACTED>/stoka-tv-media:/srv/media:Z"
+      - media:/srv/media:ro
     build:
       context: ./backend
     environment:
-      - NODE_ENV=$NODE_ENV
-      - DEBUG=$BACKEND_DEBUG
-    command: [ npm, run, $BACKEND_START_SCRIPT ]
+      - NODE_ENV=production
+      - DEBUG=""
+    command: [ npm, run, start ]
     ports:
       - 3100:8080
 
@@ -79,7 +97,8 @@ services:
       - 3101:80
 ```
 
-### Syncing from Google Drive
+### ~~Syncing from Google Drive~~ (deprecated)
+(⚠️ This is not necessary when using direct file upload through [filegator](https://filegator.io/))
 1. Get root_folder_id from a Google Drive URL (https://drive.google.com/drive/u/0/folders/<root_folder_id>)
 2. Follow the [rclone documentation](https://rclone.org/drive/#service-account-support) to create a service account file in the [Google Cloud console](https://console.cloud.google.com/iam-admin) and download the private key as a JSON file.
 3. Set up a new entry in the rclone configuration file
